@@ -25,7 +25,7 @@
 
 # **What are differences between supporting on Patreon and supporting on Twitch?**
 **Patreon Pros:**
-* _Patreon only takes between 5-10% for their fees, giving most of your support to creators._
+* __Patreon only takes between 5-10% for their fees, giving most of your support to creators.__
 * Patreon gives access to more support options. You can give as little or as much as you want using more tier options or the custom option to plug in your own support amount. If you want to give 3.54 for some reason, you can.
 * Patreon has clear and defined goals that let users know where DBMs support stands
 * Patreon has better discord integration that allows PER tier discord roles. This allows incrementally better rewards the higher the users sub tier.
@@ -41,7 +41,7 @@
 * Twitch lets you control when you are billed. If you sub on 5th, you are billed every month on 5th.
 * Users who don't have access to Patreon do to country blocks can offer their support via Twitch
 **Twitch Cons:**
-* _Twitch takes about 50% of your support amount for their fees (ouch). A lot less of your support actually reaches the creator._
+* __Twitch takes about 50% of your support amount for their fees (ouch). A lot less of your support actually reaches the creator.__
 * Twitch has less financial options. You can only do subs for 5, 10, or 25, period. This Means no less than 5 dollar options or greater than 25 options and far less options in between as well.
 * Twitch integration only allows a single role for all 3 tiers. There is no way to automatically assign users from each tier to 3 different roles at this time. This means I can't give additional rewards to tier 2 and tier 3 subs. If you are a tier 2 or tier 3 sub, you're discord perks will still be same as tier 1.
 
@@ -50,7 +50,7 @@
 * It's good for users to have more options. Especially users who do not have access to Patreon
 
 # **Which should I use?**
-* As a creator, I'm biased to say Patreon has far lower "man in the middle" fees than twitch. If you can use Patreon, this is ideal way to give support. If you're already a Patreon supporter, #nochanges
+* __As a creator, I'm biased to say Patreon has far lower "man in the middle" fees than twitch. If you can use Patreon, this is ideal way to give support. If you're already a Patreon supporter, #nochanges__
 * However, I also fully recognize many avoid Patreon for various reasons and Twitch gives an alternative option to those who do not want to (or can not) use Patreon and has great potential to bring in new support.
 * I also recognize that some current Patreon supporters likely will prefer twitch and might move their sub over to it, which will likely have a fairly negative financial impact to addon authors initially, but will hopefully balance out by the new users that are brought in.
 
