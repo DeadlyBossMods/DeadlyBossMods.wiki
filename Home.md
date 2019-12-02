@@ -7,3 +7,5 @@
 [ReadMe: Voice Pack Authors](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/ReadMe:-Voice-Pack-Authors)
 
 ## Usage Docs for Users:
+
+[[Guide] DBM Nameplate Auras](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-Nameplate-Auras)
