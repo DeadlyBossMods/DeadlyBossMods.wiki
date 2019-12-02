@@ -13,3 +13,5 @@
 [[Guide] Custom Chat Tab](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-Custom-Chat-Tab)
 
 [[Guide] DBM Global Filter Options](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-Global-Filter-Options)
+
+[[Guide] Special Warning Sound Config](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-Special-Warning-Sound-Config)
