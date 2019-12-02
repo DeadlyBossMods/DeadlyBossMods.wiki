@@ -21,3 +21,5 @@
 [[Guide] DBM Profiles](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-Profiles)
 
 [[Guide] DBM & Voicepacks](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-&-Voicepacks)
+
+[[Guide] Notes](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-Notes)
