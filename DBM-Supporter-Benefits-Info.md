@@ -25,7 +25,7 @@
 
 # **What are differences between supporting on Patreon and supporting on Twitch?**
 **Patreon Pros:**
-* [u]Patreon only takes between 5-10% for their fees, giving most of your support to creators.[/u]
+* (_)Patreon only takes between 5-10% for their fees, giving most of your support to creators.
 * Patreon gives access to more support options. You can give as little or as much as you want using more tier options or the custom option to plug in your own support amount. If you want to give 3.54 for some reason, you can.
 * Patreon has clear and defined goals that let users know where DBMs support stands
 * Patreon has better discord integration that allows PER tier discord roles. This allows incrementally better rewards the higher the users sub tier.
@@ -41,7 +41,7 @@
 * Twitch lets you control when you are billed. If you sub on 5th, you are billed every month on 5th.
 * Users who don't have access to Patreon do to country blocks can offer their support via Twitch
 **Twitch Cons:**
-* [u]Twitch takes about 50% of your support amount for their fees (ouch). A lot less of your support actually reaches the creator.[/u]
+* (_)Twitch takes about 50% of your support amount for their fees (ouch). A lot less of your support actually reaches the creator.
 * Twitch has less financial options. You can only do subs for 5, 10, or 25, period. This Means no less than 5 dollar options or greater than 25 options and far less options in between as well.
 * Twitch integration only allows a single role for all 3 tiers. There is no way to automatically assign users from each tier to 3 different roles at this time. This means I can't give additional rewards to tier 2 and tier 3 subs. If you are a tier 2 or tier 3 sub, you're discord perks will still be same as tier 1.
 
