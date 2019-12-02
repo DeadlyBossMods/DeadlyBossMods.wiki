@@ -23,7 +23,7 @@
 * Includes benefits of previous ranks, but with "Artifact" supporter color on DBM Discord server
 * In addition, you will also gain contributor rank in discord and have access to and be able to take part in behind the scenes development conversations and your opinion in this conversaitons will matter strongly.
 
-**# What are differences between supporting on Patreon and supporting on Twitch?**
+# **What are differences between supporting on Patreon and supporting on Twitch?**
 **Patreon Pros:**
 * [u]Patreon only takes between 5-10% for their fees, giving most of your support to creators.[/u]
 * Patreon gives access to more support options. You can give as little or as much as you want using more tier options or the custom option to plug in your own support amount. If you want to give 3.54 for some reason, you can.
@@ -45,12 +45,12 @@
 * Twitch has less financial options. You can only do subs for 5, 10, or 25, period. This Means no less than 5 dollar options or greater than 25 options and far less options in between as well.
 * Twitch integration only allows a single role for all 3 tiers. There is no way to automatically assign users from each tier to 3 different roles at this time. This means I can't give additional rewards to tier 2 and tier 3 subs. If you are a tier 2 or tier 3 sub, you're discord perks will still be same as tier 1.
 
-**# Why are you suddenly offering Twitch options?**
+# **Why are you suddenly offering Twitch options?**
 * To be honest, this is always something I thought would be pretty cool, it just wasn't something Twitch supported for addon authors, until now. Twitch just started offering this as an experiment on their side.
 * It's good for users to have more options. Especially users who do not have access to Patreon
 
-**# Which should I use?**
-* [u]As a creator, I'm biased to say Patreon has far lower "man in the middle" fees than twitch. If you can use Patreon, this is ideal way to give support. If you're already a Patreon supporter, #nochanges[/u]
+# **Which should I use?**
+* As a creator, I'm biased to say Patreon has far lower "man in the middle" fees than twitch. If you can use Patreon, this is ideal way to give support. If you're already a Patreon supporter, #nochanges
 * However, I also fully recognize many avoid Patreon for various reasons and Twitch gives an alternative option to those who do not want to (or can not) use Patreon and has great potential to bring in new support.
 * I also recognize that some current Patreon supporters likely will prefer twitch and might move their sub over to it, which will likely have a fairly negative financial impact to addon authors initially, but will hopefully balance out by the new users that are brought in.
 
@@ -60,10 +60,10 @@
 * While I wanted to match Tier 1 2 and 3 Twitch subs to existing 5 dollar, 10 dollar and 25 dollar patreon tiers, it's simply not possible at this time. As such, all twitch subs are matched to the 5 dollar Titanforged Rare tier and benefits. If the Twitch integration improves in future, I'll grant access to the "Epic" and "Legendary" tiers to tier 2 and tier 3 Twitch subs. Twitch does gain access to cross server access to DBMs twitch emoji's though.
 * All the tiers are broken down above that explain what is unlocked as a Patreon sub or as a Twitch sub.
 
-**# Support on Patreon:**
+# **Support on Patreon:**
 https://www.patreon.com/deadlybossmods (click "become a patron)
 
-**# Support on Twitch:**
+# **Support on Twitch:**
 https://www.twitch.tv/mysticalos/ (click subscribe at top)
 
 # **Support through Paypal**
