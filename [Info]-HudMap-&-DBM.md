@@ -47,7 +47,7 @@ DBM's HUDMap It was recently revived and updated with new 3rd party accessible A
 
 **DBMHudMap:SetFixedZoom(yards)**
 
-This should be used if you are adding objects to HUD over a great range. The default behavior of HUDMap is to zoom out intil all tracked objects are within radius. This means if you are tracking objects that are 1000 yards apart for example, the objects would be so tiny on hud that you wouldn't really see anything meaningful. Calling this disables the huds dynamic scaling and sets it to a fixed radius size. To clear fixed radius and set it back to dynamic just call this function with any non number value or nil.
+This should be used if you are adding objects to HUD over a great range. The default behavior of HUDMap is to zoom out until all tracked objects are within radius. This means if you are tracking objects that are 1000 yards apart for example, the objects would be so tiny on hud that you wouldn't really see anything meaningful. Calling this disables the huds dynamic scaling and sets it to a fixed radius size. To clear fixed radius and set it back to dynamic just call this function with any non number value or nil.
 
 **DBMHudMap:SetFixedUpdateRate(interval)**
 
