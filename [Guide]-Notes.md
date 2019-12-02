@@ -34,4 +34,4 @@ You can copy notes from one spec or character to another via the profile drop do
 
 ## Demo:
 
-https://www.youtube.com/watch?v=Oh72mxujtoM[/bbvideo]
+https://www.youtube.com/watch?v=Oh72mxujtoM
