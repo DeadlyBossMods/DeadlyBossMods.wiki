@@ -10,7 +10,7 @@ Configuring the 7 Types to any color you choose. These below are the defaults bu
 
 And of course, yes it can be disabled. Uncheck the box below and DBM timers will use only the color configuration from "Bar Setup" for all timers, just as it did in previous versions.
 
-![dbm_bar_color_types_disable](ttps://www.deadlybossmods.com/dbm_images/dbm_bar_color_types_disable.jpg)
+![dbm_bar_color_types_disable](https://www.deadlybossmods.com/dbm_images/dbm_bar_color_types_disable.jpg)
 
 In addition, the default assignments for each timer can be changed within boss mod settings as seen below. Allowing you to refine the colors used by the mods to be just the way you want them.
 
