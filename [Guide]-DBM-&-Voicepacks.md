@@ -4,7 +4,7 @@ For anyone that's been following process on the current DBM alpha versions. Me a
 
 It has always been my belief that the fragmentation of VEM being it's own fork was never good for either project. They did amazing voice work, but often their mods lacked updates to the encounter modules themselves and their core also often lacked the constant improvements being made to DBM-Core on a more frequent basis since they always had to port official DBM updates into their fork. As a result, DBM had better maintained, more up to date mods, and better language support, but no voices.
 
-They also worked on integrating the dead HudMap into VEM and got inventive with that too. This has now also been worked into DBM. More back story in [url=http://dev.deadlybossmods.com/forum/viewtopic.php?f=7&t=13]HudMap article[/url]
+They also worked on integrating the dead HudMap into VEM and got inventive with that too. This has now also been worked into DBM. More back story in [[Info] HudMap & DBM](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BInfo%5D-HudMap-&-DBM)
 
 Working together, we can focus on the parts we play in bringing something better all around while eliminating mod fragmentation and inconsistencies.
 
