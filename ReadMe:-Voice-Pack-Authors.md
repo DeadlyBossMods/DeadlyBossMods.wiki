@@ -42,7 +42,7 @@ Example TOC File:
 
 File structure:
 You can learn proper file structure by following the VPDemo
-http://wow.curseforge.com/addons/dbm-voicepack-demo/
+https://www.curseforge.com/wow/addons/dbm-voicepack-demo
 
 Additional Information:
 
