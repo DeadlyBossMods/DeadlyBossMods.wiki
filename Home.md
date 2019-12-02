@@ -6,6 +6,8 @@
 
 [ReadMe: Voice Pack Authors](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/ReadMe:-Voice-Pack-Authors)
 
+[[Info] HudMap & DBM](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BInfo%5D-HudMap-&-DBM)
+
 ## Usage Docs for Users:
 
 [[Guide] DBM Nameplate Auras](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-Nameplate-Auras)
@@ -17,3 +19,5 @@
 [[Guide] Special Warning Sound Config](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-Special-Warning-Sound-Config)
 
 [[Guide] DBM Profiles](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-Profiles)
+
+[[Guide] DBM & Voicepacks](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-&-Voicepacks)
