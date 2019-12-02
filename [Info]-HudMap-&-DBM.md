@@ -46,27 +46,35 @@ DBM's HUDMap It was recently revived and updated with new 3rd party accessible A
 # Developer API Calls:
 
 **DBMHudMap:SetFixedZoom(yards)**
+
 This should be used if you are adding objects to HUD over a great range. The default behavior of HUDMap is to zoom out intil all tracked objects are within radius. This means if you are tracking objects that are 1000 yards apart for example, the objects would be so tiny on hud that you wouldn't really see anything meaningful. Calling this disables the huds dynamic scaling and sets it to a fixed radius size. To clear fixed radius and set it back to dynamic just call this function with any non number value or nil.
 
 **DBMHudMap:SetFixedUpdateRate(interval)**
+
 This sets the value of fixedOnUpdateRate which is a numeric value that tells HUDMap how often to refresh. The default value is 0.03 and I don't really recommend changing it much. Making rate slower doesn't save much cpu and making it faster doesn't make it that much more fluid. 0.03 was tested to actually be the most judder free refresh rate for 60fps displays. If you do add support for this, like I did when I wrote Questie integration, I suggest doing it via some kind of slider where user can find the most fluid update rate for the fps/refresh rate that they play at.
 
 **DBMHudMap:RegisterPositionMarker(uniqueID, name, texture, x, y, radius, duration, red, green, bblue, alpha, blend, useLocalMap, LocalMapId):Appear()**
+
 Probably main call you'd use if using HudMap if putting HUD markers on objects/locations in the world. This lets you register an object on the hud at specific world or local coords. If you set useLocalMap to true, then it expects LOCAL map ID (C_Map.GetBestMapForUnit) and map ID based coords. if useLocalMap is nil or false, it expects WORLD instance ID and coords (from UnitPosition/GetInstanceInfo). Internally, HUDMap will always use world/instance coords and is completely unaffected by map changes or even the map tampering classic does near instance portals. When Local coords are given DBM HUDMap just auto converts them using C_Map.GetWorldPosFromMapPos function that blizzard provides, allowing accurate local to world coords (well, as accurate as the local coords you plugin, more specific the better since certain map sizes can require some decimal places for precision)
 You can also pass additional functions on this call such as :RegisterForAlerts, Pulse, Rotate, etc.
 
 **DBMHudMap:RegisterRangeMarkerOnPartyMember(uniqueID, texture, person, radius, duration, red, green, blue, alpha, blend, canFilterSelf)**
+
 This is main call you'd use if the object you're tracking is an actual persin in your group. This requires no coords and HUDMap handles all the tracking of unit. This is also a moving marker, meaning it follows target wherever they go. canFilterSelf being true tells HUD that if target is "player" unit ID, to basically set alpha to 0 making marker invisible. Tracking still happens but without visible marker. This is useful if you want to use the player as an anchor point but not have anything visible for it. You may do this if you are creating a line/edge between two points with player being one of them.
 
 **markerObject:EdgeTo(point_or_unit_or_x, from_y, duration, r, g, b, a, w, texfile, extend)**
+
 You use this function to draw a line from one hud marker to another. There is an example usage of this in the Questie Integration url at bottom. Basically the start point is an actual existing marker, which you get by calling DBMHudMap:GetEncounterMarker(uniqueID..name). The destination point can be handled 3 different ways. Using another existing marker/point table reference, using a specific unit in party, or simply using x or y coords (world). Depending on what you pass determines how some other args (like y) are handled so definitely look at the EdgeTo function in DBM-Core/HudMap.lua
 You can clear an edge manually or you can destroy any of two points used in edge and the edge will automatically be removed by HUDMap if one of it's points were destroyed.
 
 **DBMHudMap:FreeEncounterMarkerByTarget(uniqueID, name)**
+
 This is probably easiest way to clear a marker you've put on the HUD but not the only way to do it. You may want to dive deeper into HUDMap code if you need to do anything more specific.
 
 **DBMHudMap:FreeEncounterMarkers()**
+
 Don't do this. You may think it's ok to wipe all HUDMarkers at once but you have to consider that another addon may also be using HUD. clear YOUR points manually with appropriate calls to make sure you don't accidentally wipe another addons markers.
 
 **Code Examples:**
+
 You can basically look at the Questie integration I wrote for some general usage ideas here: https://github.com/AeroScripts/QuestieDev/blob/master/Modules/QuestieDBMIntegration.lua
