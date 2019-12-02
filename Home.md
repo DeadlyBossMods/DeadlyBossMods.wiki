@@ -9,3 +9,5 @@
 ## Usage Docs for Users:
 
 [[Guide] DBM Nameplate Auras](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-Nameplate-Auras)
+
+[[Guide] Custom Chat Tab](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-Custom-Chat-Tab)
