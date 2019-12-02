@@ -12,13 +12,9 @@ We've spent the last 3 weeks working hard to get everything finally ready and I 
 
 ## Here is what you need.
 
-1. Latest DBM version off here or curse.
+1. Latest DBM version
 
-2. 3rd party voice packs available 
-
-Primary voice pack: [http://wow.curseforge.com/addons/dbm-voicepack-vem/](VEM (English TTS))
-
-Search curse for more voice packs: [Search Curse](https://www.curseforge.com/wow/addons/search?search=dbm+voice)
+2. 3rd party voice packs available. Primary voice pack: [http://wow.curseforge.com/addons/dbm-voicepack-vem/](VEM (English TTS)). Search curse for more voice packs: [Search Curse](https://www.curseforge.com/wow/addons/search?search=dbm+voice)
 
 3. Once installed correctly in Addons Folder.
 
