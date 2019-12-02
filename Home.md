@@ -23,3 +23,5 @@
 [[Guide] DBM & Voicepacks](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-&-Voicepacks)
 
 [[Guide] Notes](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-Notes)
+
+[[Guide] Color bars by type](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-Color-bars-by-type)
