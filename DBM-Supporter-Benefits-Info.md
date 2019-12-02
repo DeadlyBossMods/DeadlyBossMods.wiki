@@ -25,7 +25,7 @@
 
 # **What are differences between supporting on Patreon and supporting on Twitch?**
 **Patreon Pros:**
-* (_)Patreon only takes between 5-10% for their fees, giving most of your support to creators.(_)
+* _Patreon only takes between 5-10% for their fees, giving most of your support to creators._
 * Patreon gives access to more support options. You can give as little or as much as you want using more tier options or the custom option to plug in your own support amount. If you want to give 3.54 for some reason, you can.
 * Patreon has clear and defined goals that let users know where DBMs support stands
 * Patreon has better discord integration that allows PER tier discord roles. This allows incrementally better rewards the higher the users sub tier.
