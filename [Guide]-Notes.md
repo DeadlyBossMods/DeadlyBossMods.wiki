@@ -16,11 +16,11 @@ This option is enabled by default.
 
 You can configure behavior of notes with name via SW5 options
 
-[img]https://www.deadlybossmods.com/dbm_images/dbm_notes_special_alert_with_name_config.jpg[/img]
+![dbm_notes_special_alert_with_name_config](https://www.deadlybossmods.com/dbm_images/dbm_notes_special_alert_with_name_config.jpg)
 
 You can copy notes from one spec or character to another via the profile drop downs shown in main stats area.
 
-[img]https://www.deadlybossmods.com/dbm_images/dbm_notes_profile_copy.jpg[/img]
+![dbm_notes_profile_copy](https://www.deadlybossmods.com/dbm_images/dbm_notes_profile_copy.jpg)
 
 ## Additional Notes:
 
