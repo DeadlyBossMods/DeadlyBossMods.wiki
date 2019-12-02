@@ -1,4 +1,4 @@
-Welcome to the DeadlyBossMods wiki!
+# DBM Supporter Benefits Info
 
 [DBM Supporter Benefits Info](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/DBM-Supporter-Benefits-Info)
 
