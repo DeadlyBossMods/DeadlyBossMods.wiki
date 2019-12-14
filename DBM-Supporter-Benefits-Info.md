@@ -1,3 +1,9 @@
+Supporting DBM helps me continue to focus on DBM full time with unparalleled dedication while also enabling me to be a most available caregiver to mother. You can read more about me and my story on patreon or the "status update" thread on here to know about this journey, it's ups and it's downs, and commitment to provide high quality mods with your support. I could not do this without all of you.
+
+Continued support will always still needed to keep the ball rolling though. Despite last years huge surge, most of that surge is long gone and all eaten away by a mountain of medical costs. Many supported me when my health was in need and I'll always be greatful for those that supported me through that. However, the great majority of that support was for me (and not DBM) and very short term, from those who read my story. Now, I need people to continue support and believe in the work that I do, for the long haul. Lets keep making DBM together for years to come. Join the discord, sport your discord support rank and enter discussion with myself and other members of this great and large DBM community in both public and private supporters channels. :)
+
+# **Here is a break down of supporter benefits**
+
 **Uncommon (Patreon):**
 * Access to Patron only feed on this site and a special "Uncommon" supporter color on DBM Discord server (Patreon Only)
 * Access to Supporter only discord channel on DBM Discord, which may have additional DBM status updates and conversations.
