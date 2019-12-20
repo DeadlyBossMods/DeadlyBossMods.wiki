@@ -44,7 +44,7 @@ Continued support will always still needed to keep the ball rolling though. Desp
 **Twitch Pros:**
 * Twitch gives access to Twitch only features (like emotes).
 * Twitch integrates directly with Twitch client/curseforge, the number 1 platform for Addon distribution. This means you probably already have an account. The sub button will literally appear on addon page on client.
-* If you have Amazon prime, you are provided with a free once a month sub at NO ADDITIONAL COST to you. If you aren't using your free sub for another author or streamer, you can use it on DBM and not let it go to waste. Caveat, it doesn't auto renew, so you have to use it manually once a month.
+* **If you have Amazon prime, you are provided with 1 free once a month sub at NO ADDITIONAL COST to you. If you aren't using your free sub for another author or streamer, you can use it on DBM and not let it go to waste. Caveat, it doesn't auto renew, so you have to use it manually once a month**.
 * Twitch lets you control when you are billed. If you sub on 5th, you are billed every month on 5th.
 * Users who don't have access to Patreon do to country blocks can offer their support via Twitch
 
