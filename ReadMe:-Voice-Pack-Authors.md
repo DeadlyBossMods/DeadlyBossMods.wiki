@@ -24,7 +24,7 @@ Voice Pack TOC File:
 Example TOC File:
 
 ```
-## Interface: 80205
+## Interface: 80300
 ## X-Min-Interface: 60000
 ## Title:|cffffe00a<|r|cffff7d0aDBM|r|cffffe00a>|r |cff69ccf0Voicepack VEM|r
 ## Title-zhCN:|cffffe00a<|r|cffff7d0aDBM|r|cffffe00a>|r |cff69ccf0VEM语音包|r
@@ -36,7 +36,7 @@ Example TOC File:
 ## X-DBM-Voice: 1
 ## X-DBM-Voice-Name: VEM English Female
 ## X-DBM-Voice-ShortName: VEM
-## X-DBM-Voice-Version: 9
+## X-DBM-Voice-Version: 10
 ## X-DBM-Voice-HasCount: 1
 ```
 
