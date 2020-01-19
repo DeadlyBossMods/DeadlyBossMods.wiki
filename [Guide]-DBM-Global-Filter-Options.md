@@ -4,7 +4,7 @@ Recently a new filter was added and it was decided this new filter should be ON 
 
 Below is a screen shot of the global filters, which you can access by doing "/dbm" slash command then clicking "options" then "Global Disable & Filter Option".
 
-![DBM_Global_Disable_Filters](http://mysticaloscom.siteprotect.net/images/DBM/DBM_Global_Disable_Filters)
+![DBM_Global_Disable_Filters](http://mysticaloscom.siteprotect.net/images/DBM/DBM_Global_Disable_Filters.jpg)
 
 In this example screen shot, the only thing filtered are general TARGET messages. This is a filter added in DBM 7.3.15+ that is on by default. This filters warnings like "debuff on target1, target2, target3" but not messages like "Phase 1" or generic spell warnings that were not deemed important enough to be louder/bigger special warnings. Anything that's a special warning is also not filtered by this, even if it's a target warning.
 
