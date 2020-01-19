@@ -41,7 +41,7 @@ Special thanks to Antiarc for original mod and concept and permission to carry o
 
 In patch 7.1 blizzard ended HUDMap in dungeons/raid forever with a single change to prevent position data being available. This was mostly to break other mods that went even further than hudmap did in terms of automation such as Exorsus Raid Tools. However, it wasn't possible to break one without breaking everything else relying on said apis. Since then, HUDMap remains in DBM but mostly dorment on retail.
 
-DBM's HUDMap It was recently revived and updated with new 3rd party accessible APIs to allow 3rd party mods to make use of it's features. This allowd a new integration with Questie on WoW Classic and can be used outdoors in some of it's former splender. It also still supports "/dbm hud" slash command for use for basic arrows and other fancy functions that can be put to use outdoors.
+DBM's HUDMap It was recently revived and updated with new 3rd party accessible APIs to allow 3rd party mods to make use of it's features. This allowed a new integration with Questie on WoW Classic and can be used outdoors in some of it's former splender. It also still supports "/dbm hud" slash command for use for basic arrows and other fancy functions that can be put to use outdoors.
 
 # Developer API Calls:
 
