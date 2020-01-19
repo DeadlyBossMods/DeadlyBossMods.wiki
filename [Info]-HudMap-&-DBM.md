@@ -28,7 +28,7 @@ So, to bridge this hole people have been clammering for, it left me with option 
 
 3. Uses about 50% less cpu when in use, compared to stand alone Hudmap or VEM.
 
-4. Has a ![DBM_hud_global_disable](https://www.deadlybossmods.com/dbm_images/DBM_hud_global_disable.jpg) single checkbox global disable that completely disables it in one click, so it is never forced, or difficult to disable.
+4. Has a ![DBM_hud_global_disable](http://mysticaloscom.siteprotect.net/images/DBM/DBM_hud_global_disable.jpg) single checkbox global disable that completely disables it in one click, so it is never forced, or difficult to disable.
 
 5. Can also be disabled per mod, per spell, like any other option. So you can still use it on any fight you wish while disable on others.
 https://www.youtube.com/embed/MoKXwrnFpjw?feature=oembed
