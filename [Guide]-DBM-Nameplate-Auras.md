@@ -2,8 +2,8 @@ Nameplate Auras are one of the newer features to DBM added in legion somewhat re
 
 This is where DBM comes in. The nameplate aura feature simply adds icons over relevant nameplates to help you identify important events in a crowd of nameplates. A mob fixating you, an important buff or debuff on an enemy that effects encounter and requires action etc. These nameplates can be enabled/disabled on a per encounter basis within any bosses option panels right under a convenient nameplate header.
 
-![DBM_Nameplate_Boss_Options](https://www.deadlybossmods.com/dbm_images/DBM_Nameplate_Boss_Options.jpg)
+![DBM_Nameplate_Boss_Options](http://mysticaloscom.siteprotect.net/images/DBM/DBM_Nameplate_Boss_Options.jpg)
 
 DBM also offers global disables as well for nameplates. If you don't want to use feature at all, then you can disable it completely with a single box per usual. DBM always aims to be able to disable any feature globally without having to do it for every single encounter.
 
-![DBM_Nameplate_Global_Filters](https://www.deadlybossmods.com/dbm_images/DBM_Nameplate_Global_Filters.jpg)
+![DBM_Nameplate_Global_Filters](http://mysticaloscom.siteprotect.net/images/DBM/DBM_Nameplate_Global_Filters.jpg)
