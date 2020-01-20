@@ -10,6 +10,8 @@
 
 ## Usage Docs for Users:
 
+[[New User Guide] What Modules are for you?](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-What-Modules-are-for-you)
+
 [[Guide] DBM Nameplate Auras](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-Nameplate-Auras)
 
 [[Guide] DBM Global Filter Options](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-Global-Filter-Options)
