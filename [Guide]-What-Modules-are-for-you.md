@@ -19,19 +19,19 @@ Useful if you do a lot of PVPing. Supports retail and classic.
 You want these if you plan on doing timewalking raids for Black Temple, Ulduar, or Firelands. These raids are not as pushover as typical LFR and mods can be quite helpful. These are for retail only.
 
 # These are media packs that extend available countdown or event sounds
-[DBM-Sound Event Pack](https://www.curseforge.com/wow/addons/deadly-boss-mods-dbm-event-sound-pack)
-[DBM-SmoothMcGroove Event Sound Pack](https://www.curseforge.com/wow/addons/deadly-boss-mods-dbm-smoothmcgroove-event-pack)
-[DBM-Overwatch Count Pack](https://www.curseforge.com/wow/addons/deadly-boss-mods-dbm-overwatch-countdown-pack)
-[DBM-Heroes of the Storm Count Pack](https://www.curseforge.com/wow/addons/deadly-boss-mods-dbm-heroes-of-the-storm-hots)
+### [DBM-Sound Event Pack](https://www.curseforge.com/wow/addons/deadly-boss-mods-dbm-event-sound-pack)
+### [DBM-SmoothMcGroove Event Sound Pack](https://www.curseforge.com/wow/addons/deadly-boss-mods-dbm-smoothmcgroove-event-pack)
+### [DBM-Overwatch Count Pack](https://www.curseforge.com/wow/addons/deadly-boss-mods-dbm-overwatch-countdown-pack)
+### [DBM-Heroes of the Storm Count Pack](https://www.curseforge.com/wow/addons/deadly-boss-mods-dbm-heroes-of-the-storm-hots)
 
 Recommended if you like customizing your countdowns for timers or adding flare to your setup like victory (or wipe) sounds, battle or dungeon music, etc.
 
 # Here is a list of modules you do **NOT** want
 
-DBM-Profiles
-DBM-Interrupts
-DBM-VictorySounds
-DBM-LootReminder
-DPMCore aka Deadly PVP Mods
+### DBM-Profiles
+### DBM-Interrupts
+### DBM-VictorySounds
+### DBM-LootReminder
+### DPMCore aka Deadly PVP Mods
 
 If any of these addons are installed, they can cause problems with DBMs functionality. They are all 3rd party modules that are no longer maintained because they've been integrated into DBM in some form or they were abandoned.
