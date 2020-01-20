@@ -26,6 +26,13 @@ You want these if you plan on doing timewalking raids for Black Temple, Ulduar, 
 
 Recommended if you like customizing your countdowns for timers or adding flare to your setup like victory (or wipe) sounds, battle or dungeon music, etc.
 
+# Additional raid modules that exist:
+### [DBM-Legion](https://www.curseforge.com/wow/addons/deadly-boss-mods-dbm-legion)
+### [DBM-Warlords of Draenor](https://www.curseforge.com/wow/addons/deadly-boss-mods-wod)
+### [DBM-Mists of Pandaria](https://www.curseforge.com/wow/addons/deadly-boss-mods-mop)
+
+These raid modules exist but currently there are no timewalking raids in these expansions of content yet. That said, even if you don't need warnings or timers to get through these zones, you may be interested in installing them for statistical tracking for transmog runs or something.
+
 # Here is a list of modules you do **NOT** want
 
 ### DBM-Profiles
