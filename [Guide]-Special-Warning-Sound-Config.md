@@ -14,6 +14,8 @@ I highlight the sounds in particular since many users don't realize that these g
 
 Now, onto more advanced special warning config. Per special warning per mod sound config. This was meant for customizing specific warnings to be personal to you. Maybe you are doing a fight like Mythic KJ and there are a lot of aoe warning a lot of personal warnings and more than one instant raid wipe mechanic. So same "beware" etc sounds for each of 5 warning types isn't enough. This is when you want to customize at the mod level instead of global level.
 
+![dbm_specialwarning_per_alert](https://www.deadlybossmods.com/dbm_images/dbm_specialwarning_per_alert.jpg)
+
 ## Demo
 
 https://www.youtube.com/embed/6V_ut-tczDk
