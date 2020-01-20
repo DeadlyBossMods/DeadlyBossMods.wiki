@@ -5,10 +5,11 @@ First thing you want to do is put stuff where you want it. When you get into you
 
 If you want to read more about the color bar options, you can do that at article here: https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-Color-bars-by-type
 
-Here I just want to cover more basic setup tipsIf you do not want two bar anchors and instead only want one, you can disable the large bar anchor in options and then the small bar anchor will be only place timers exist.
+Here I just want to cover more basic setup tips. Below you can see the extra bar options at bottom that control the two bar anchors (normal and large). You can configure themto be diff sizes and behaviors (one can be filling while another draining for example). Or if you want, just disable the large bar anchor entirely and have only regular bars in a single spot.
+![dbm_bar_anchor_options](http://mysticaloscom.siteprotect.net/images/DBM/dbm_bar_anchor_options.jpg)
 
 # Privacy
 
 Privacy is a very important part of DBM. While DBM supports cool features like status whispers, these features are absolutely elective. This means you can opt out of them and turn them off in options. Moreover, it even features a master override setting that allows the raid leader override rest of raid. If raid leader has disabled status whispers, then any DBM user in his raid will recieve a command on boss engage that says so and will automatically adhere to the raid leaders whim. That said, it never hurts to turn it off yourself in case raid leader forgot to or raid leader is sitting out.
 
-![dbm_whisper_privacy_options](http://mysticaloscom.siteprotect.net/images/DBM/dbm_whisper_privacy_options.jpg)
+![dbm_whisper_privacy_options](http://mysticaloscom.siteprotect.net/images/DBM/dbm_whisper_privacy.jpg)
