@@ -12,6 +12,8 @@
 
 [[New User Guide] What Modules are for you?](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-What-Modules-are-for-you)
 
+[[New User Guide] Initial Setup Tips](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BNew-User-Guide%5D-Initial-Setup-Tips)
+
 [[Guide] DBM Nameplate Auras](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-Nameplate-Auras)
 
 [[Guide] DBM Global Filter Options](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-Global-Filter-Options)
