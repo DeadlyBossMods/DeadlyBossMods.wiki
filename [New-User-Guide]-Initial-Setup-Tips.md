@@ -1,6 +1,9 @@
 # Setup positions
 First thing you want to do is put stuff where you want it. When you get into your first boss fight you don't want to be trying to move stuff then. DBM has a command `/dbm unlock` that will immediately show both timer anchors the info frame and range checker frames. Everything should be dragable in this mode.
 
+# Setup Warning Options
+https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-Special-Warning-Sound-Config pretty much covers most special warning options already. What's not mentioned there is that both raid warnings and special warnings have a "move me" button. That's where you can move warnings a bit. By default they are quite centered but you may want to move it up or down some based on your preference.
+
 # Setup Timer options
 
 If you want to read more about the color bar options, you can do that at article here: https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-Color-bars-by-type
