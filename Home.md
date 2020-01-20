@@ -10,7 +10,7 @@
 
 ## Usage Docs for Users:
 
-[[New User Guide] What Modules are for you?](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-What-Modules-are-for-you)
+[[New User Guide] What Modules are for you?](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BNew-User-Guide%5D-What-Modules-are-for-you)
 
 [[New User Guide] Initial Setup Tips](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BNew-User-Guide%5D-Initial-Setup-Tips)
 
