@@ -11,4 +11,4 @@ Here I just want to cover more basic setup tipsIf you do not want two bar anchor
 
 Privacy is a very important part of DBM. While DBM supports cool features like status whispers, these features are absolutely elective. This means you can opt out of them and turn them off in options. Moreover, it even features a master override setting that allows the raid leader override rest of raid. If raid leader has disabled status whispers, then any DBM user in his raid will recieve a command on boss engage that says so and will automatically adhere to the raid leaders whim. That said, it never hurts to turn it off yourself in case raid leader forgot to or raid leader is sitting out.
 
-![dbm_whisper_privacy_options](http://mysticaloscom.siteprotect.net/images/DBM/dbm_whisper_privacy_options.jpg)
+![dbm_whisper_privacy_options](http://mysticaloscom.siteprotect.net/images/DBM/dbm_whisper_privacy_options2.jpg)
