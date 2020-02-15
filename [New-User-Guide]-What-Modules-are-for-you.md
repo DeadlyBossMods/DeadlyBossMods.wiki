@@ -40,7 +40,7 @@ These raid modules exist but currently there are no timewalking raids in these e
 
 if any of these are installed, they'll work fine, but you may find them annoying in the nature they both create timers/alerts unless you real them in quite a bit or only use them in niche situations
 
-# Here is a list of incompatible modules you do **NOT** want
+# Here is a list of incompatible modules you **DEFINITELY** do **NOT** want
 
 ### DBM-Profiles
 ### DBM-VictorySounds
