@@ -36,7 +36,6 @@ These raid modules exist but currently there are no timewalking raids in these e
 # Here is a list of modules you do **NOT** want
 
 ### DBM-Profiles
-### DBM-Interrupts
 ### DBM-VictorySounds
 ### DBM-LootReminder
 ### DPMCore aka Deadly PVP Mods
