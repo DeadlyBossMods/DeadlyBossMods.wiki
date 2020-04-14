@@ -13,16 +13,16 @@ Continued support will always still needed to keep the ball rolling though. Desp
 * Includes benefits of uncommon rank, but with "Rare" supporter color on DBM Discord server
 * In addition, if you are a Discord Nitro user, you can use cross server emoji on DBM Discord.
 
-**Rare Titanforge (Patreon)/ Twitch Subscriber (Any Tier):**
+**Rare Titanforge (Patreon)/ Twitch Subscriber (Tier 1+):**
 * Includes benefits of previous ranks
 * In addition, you can also embed files/images in Discord (great for the gifs/memes channel)
 * Access to twitch emotes, including access to them on any discord server. (Twitch only)
 
-**Epic (Patreon):**
+**Epic (Patreon)/ Twitch Subscriber (Tier 2+):**
 * Includes benefits of previous ranks, but with "Epic" supporter color on DBM Discord server
 * In addition, if you're a twitch streamer, your stream will be advertised by bumping you to top of the Discord user list with LIVE role any time you're live.
 
-**Legendary (Patreon):**
+**Legendary (Patreon)/ Twitch Subscriber (Tier 3+):**
 * Includes benefits of previous ranks, but with "Legendary" supporter color on DBM Discord server
 
 **Artifact (Patreon)**
@@ -51,7 +51,6 @@ Continued support will always still needed to keep the ball rolling though. Desp
 **Twitch Cons:**
 * __Twitch takes about 50% of your support amount for their fees (ouch). A lot less of your support actually reaches the creator.__
 * Twitch has less financial options. You can only do subs for 5, 10, or 25, period. This Means no less than 5 dollar options or greater than 25 options and far less options in between as well.
-* Twitch integration only allows a single role for all 3 tiers. There is no way to automatically assign users from each tier to 3 different roles at this time. This means I can't give additional rewards to tier 2 and tier 3 subs. If you are a tier 2 or tier 3 sub, you're discord perks will still be same as tier 1.
 
 # **Why are you suddenly offering Twitch options?**
 * To be honest, this is always something I thought would be pretty cool, it just wasn't something Twitch supported for addon authors, until now. Twitch just started offering this as an experiment on their side.
