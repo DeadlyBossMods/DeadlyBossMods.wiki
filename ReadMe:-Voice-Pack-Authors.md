@@ -19,6 +19,7 @@ Voice Pack TOC File:
 	Version 8: Contains media for Antorus
 	Version 9: Contains media for Eternal Palace
 	Version 10: Has new media for Nyalotha
+	Version 11: Has new media for 9.0 Dungeons and Castle Nathria
 "## X-DBM-Voice-HasCount: 1" Enables voice pack countdown injection. Voice pack supports adding it's own countdown to dbm countdown options.
 
 Example TOC File:
@@ -35,7 +36,7 @@ Example TOC File:
 ## X-DBM-Voice: 1
 ## X-DBM-Voice-Name: VEM English Female
 ## X-DBM-Voice-ShortName: VEM
-## X-DBM-Voice-Version: 10
+## X-DBM-Voice-Version: 11
 ## X-DBM-Voice-HasCount: 1
 ```
 
