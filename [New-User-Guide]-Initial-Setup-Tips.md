@@ -9,7 +9,7 @@ https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-Special-Warnin
 If you want to read more about the color bar options you see at top of timer setup panel, you can do that at article here: https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-Color-bars-by-type
 
 Here I just want to cover more basic setup tips. Below you can see the extra timer options that control the basic timer appearance options and timer behavior options. This is primary spot for setting texture, style, where icons are, how text appears, etc. As well as when bars transition from the small to the huge bar anchor.
-![dbm_timer_appearance_behavior.jpg](http://mysticalos.com/images/DBM/dbm_timer_appearance_behavior.jpg.jpg)
+![dbm_timer_appearance_behavior.jpg](http://mysticalos.com/images/DBM/dbm_timer_appearance_behavior.jpg)
 
 Speaking of anchors, below are the timer anchor options. You can configure them to be diff sizes and behaviors (one can be filling while another draining for example). Or if you want, just disable the huge timer anchor entirely and have only regular timers in a single anchor.
 ![dbm_timer_anchor_options](http://mysticalos.com/images/DBM/dbm_timer_anchor_options.jpg)
@@ -18,7 +18,7 @@ Speaking of anchors, below are the timer anchor options. You can configure them 
 
 Privacy controls is very important to DBM. In fact, in a recent update these controls have been moved to their own tab to be even easier to find. While DBM supports cool features like status whispers, these features are absolutely elective. This means you can opt out of them and turn them off in options. Moreover, DBM even features some master override settings that allows the raid leader override rest of raid. For example, if a raid leader running DBM has disabled status whispers, then any DBM user in their raid will recieve a command on boss engage that says so and every DBM users addon will automatically adhere to the raid leaders whim. That said, it never hurts for each indivdiual raid member to review their own privacy options in case raid leader forgot to or raid leader is sitting out.
 
-![dbm_privacy_options](http://mysticalos.com/images/DBM/dbm_privacy_options.jpg)
+![dbm_privacy_tab](http://mysticalos.com/images/DBM/dbm_privacy_tab.jpg)
 
 ### If privacy is important, why are the status whispers on by default
 Majority of peope using DBM aren't playing at the level that privacy matters and the status whisper is a bit of a feature favorite for majority of players. Disabling any feature by default basically kills it off because average users don't know to enable things. Since those who wish to turn it off remain in a minority, the feature remains on by default.
