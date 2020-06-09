@@ -6,4 +6,4 @@ This is where DBM comes in. The nameplate aura feature simply adds icons over re
 
 DBM also offers global disables as well for nameplates. If you don't want to use feature at all, then you can disable it completely with a single box per usual. DBM always aims to be able to disable any feature globally without having to do it for every single encounter.
 
-![DBM_Nameplate_Global_Filters](http://mysticalos.com/images/DBM/DBM_Nameplate_Global_Filters.jpg)
+![DBM_Nameplate_Global_Disable](http://mysticalos.com/images/DBM/DBM_Nameplate_Global_Disable.jpg)
