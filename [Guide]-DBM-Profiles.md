@@ -6,7 +6,7 @@ DBM has have built in profiles support. Here is what you need to know
 
 3. DBM-Core has a default profile that controls only things related to core. Bar positions. Special warning colors, range finder location. Etc. All core functions. You are able to create different profiles if you wish to save diff bar positions or whatever for different characters and UIs if you wish. you can see this below in top of screen shot
 
-![dbm_core_profiles](https://www.deadlybossmods.com/dbm_images/dbm_core_profiles.jpg)
+![dbm_coreprofiles](https://www.deadlybossmods.com/dbm_images/dbm_coreprofiles.jpg)
 
 4. DBM has separate profile behaviors that can be used specifically for mod configurations. You can see that above in bottom of above screen shot.
 
