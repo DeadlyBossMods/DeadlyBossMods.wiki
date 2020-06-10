@@ -6,7 +6,7 @@ DBM has have built in profiles support. Here is what you need to know
 
 3. DBM-Core has a default profile that controls only things related to core. Bar positions. Special warning colors, range finder location. Etc. All core functions. You are able to create different profiles if you wish to save diff bar positions or whatever for different characters and UIs if you wish. you can see this below in top of screen shot
 
-![dbm_coreprofiles](https://www.deadlybossmods.com/dbm_images/dbm_coreprofiles.jpg)
+![dbm_core_profiles](http://mysticalos.com/images/DBM/dbm_core_profiles.jpg)
 
 4. DBM has separate profile behaviors that can be used specifically for mod configurations. You can see that above in bottom of above screen shot.
 
@@ -18,6 +18,6 @@ DBM has have built in profiles support. Here is what you need to know
 
 8. You do not ever select your active profile. This is always done automatically based on your current spec/character. You change specs. a new profile loads, period. The only configuration there is to enable the feature, and to copy settings from another char, or delete another chars/specs settings if needed. You Can see how this works below.
 
-![dbm_mod_profiles1](https://www.deadlybossmods.com/dbm_images/dbm_mod_profiles1.jpg)
+![dbm_mod_profiles1](http://mysticalos.com/images/DBM/dbm_mod_profiles1.jpg)
 
-![dbm_mod_profiles2](https://www.deadlybossmods.com/dbm_images/dbm_mod_profiles2.jpg)
+![dbm_mod_profiles2](http://mysticalos.com/images/DBM/dbm_mod_profiles2.jpg)
