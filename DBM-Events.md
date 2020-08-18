@@ -1,5 +1,5 @@
-== List of events ==
-=== Timers ===
+## List of events
+### Timers
 * DBM_TimerFadeUpdate
   * Returns;
   * ID: ID of the timer object
@@ -17,7 +17,7 @@
   * Elapsed: How much time has elapsed
   * Modified: How much time has been reduced or extended
 
-=== Warnings ===
+### Warnings
 * DBM_Announce
 * DBM_Debug
 * DBM_Kill
