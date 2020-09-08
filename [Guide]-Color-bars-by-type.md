@@ -6,11 +6,11 @@ The idea is to make it easier to focus to identify certain bars more easily. Is 
 
 Configuring the 7 Types to any color you choose. These below are the defaults but you are free to use whatever you wish. If you ever need to reset defaults just hit the reset button under each color wheel.
 
-![dbm_bar_color_types](https://www.deadlybossmods.com/dbm_images/dbm_bar_color_types.jpg)
+![dbm_bar_color_type](https://www.deadlybossmods.com/dbm_images/dbm_bar_color_type.jpg)
 
 And of course, yes it can be disabled. Uncheck the box below and DBM timers will use only the color configuration from "Bar Setup" for all timers, just as it did in previous versions.
 
-![dbm_bar_color_types_disable](https://www.deadlybossmods.com/dbm_images/dbm_bar_color_types_disable.jpg)
+![dbm_bar_color_type_disable](https://www.deadlybossmods.com/dbm_images/dbm_bar_color_type_disable.jpg)
 
 In addition, the default assignments for each timer can be changed within boss mod settings as seen below. Allowing you to refine the colors used by the mods to be just the way you want them.
 
@@ -22,7 +22,7 @@ In addition, the default assignments for each timer can be changed within boss m
 
 A new type 7 color type has been added. "User"
 
-![dbm_type7_bar](https://www.deadlybossmods.com/dbm_images/dbm_type7_bar.jpg)
+![dbm_cbt_type7_bar](https://www.deadlybossmods.com/dbm_images/dbm_cbt_type7_bar.jpg)
 
 This new "User" bar is not used by ANY mods by default but instead is an option designed to let user personally define any specific timers they wish into a custom setting designed exclusively to allow a user to prioritize a certain timer. This allows you to activate a custom "!" inline icon as well as set bar to always be enlarged. This also goes without saying but User bar also has it's own color options.
 
