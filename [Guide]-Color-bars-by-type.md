@@ -6,33 +6,33 @@ The idea is to make it easier to focus to identify certain bars more easily. Is 
 
 Configuring the 7 Types to any color you choose. These below are the defaults but you are free to use whatever you wish. If you ever need to reset defaults just hit the reset button under each color wheel.
 
-![dbm_bar_color_type](https://www.deadlybossmods.com/dbm_images/dbm_bar_color_type.jpg)
+![dbm_bar_color_type](http://mysticalos.com/images/DBM/dbm_bar_color_type.jpg)
 
 And of course, yes it can be disabled. Uncheck the box below and DBM timers will use only the color configuration from "Bar Setup" for all timers, just as it did in previous versions.
 
-![dbm_bar_color_type_disable](https://www.deadlybossmods.com/dbm_images/dbm_bar_color_type_disable.jpg)
+![dbm_bar_color_type_disable](http://mysticalos.com/images/DBM/dbm_bar_color_type_disable.jpg)
 
 In addition, the default assignments for each timer can be changed within boss mod settings as seen below. Allowing you to refine the colors used by the mods to be just the way you want them.
 
-![dbm_per_timer_color_config](https://www.deadlybossmods.com/dbm_images/dbm_per_timer_color_config.jpg)
+![dbm_per_timer_color_config](http://mysticalos.com/images/DBM/dbm_per_timer_color_config.jpg)
 
-![dbm_per_timer_color_dropdown](https://www.deadlybossmods.com/dbm_images/dbm_per_timer_color_dropdown.jpg)
+![dbm_per_timer_color_dropdown](http://mysticalos.com/images/DBM/dbm_per_timer_color_dropdown.jpg)
 
 ## Update
 
 A new type 7 color type has been added. "User"
 
-![dbm_cbt_type7_bar](https://www.deadlybossmods.com/dbm_images/dbm_cbt_type7_bar.jpg)
+![dbm_cbt_type7_bar](http://mysticalos.com/images/DBM/dbm_cbt_type7_bar.jpg)
 
 This new "User" bar is not used by ANY mods by default but instead is an option designed to let user personally define any specific timers they wish into a custom setting designed exclusively to allow a user to prioritize a certain timer. This allows you to activate a custom "!" inline icon as well as set bar to always be enlarged. This also goes without saying but User bar also has it's own color options.
 
 You activate custom options/color on any bar you wish via same method as before.
 
-![dbm_per_timer_color_dropdown](https://www.deadlybossmods.com/dbm_images/dbm_per_timer_color_dropdown.jpg)
+![dbm_per_timer_color_dropdown](http://mysticalos.com/images/DBM/dbm_per_timer_color_dropdown.jpg)
 
 Below you can see a Custom bar in the test mod function with both the custom icon and force enlarge enabled.
 
-![dbm_type7_w_inline](https://www.deadlybossmods.com/dbm_images/dbm_type7_w_inline.jpg)
+![dbm_type7_w_inline](http://mysticalos.com/images/DBM/dbm_type7_w_inline.jpg)
 
 In addition to that. Because I liked the custom icon so much for custom bars. I decided to expand it to other bars too!. I now use the dungeon journal icons across timers throughout different mods to further emphasize bar purposes and priorities by assigned roles or duties or importance or dispel types. Same way dungeon journal does using same icons. Not ALL bars will use inline icons. Just the ones that actually have relevance to the icons, like as rated by dungeon journal.
 
