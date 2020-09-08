@@ -2,13 +2,13 @@ This article should show you how to customize your DBM sound experience to be mo
 
 First up, global special warning settings. Here is what your main special warning sound option window looks like. You get to this window by doing "/DBM" slash in chat frame, then clicking "Options" then "Special Warning Options"
 
-![DBM_Special_announce_options](http://mysticalos.com/images/DBM/DBM_Special_announce_options.jpg)
+![dbm_special_announce_options](http://mysticalos.com/images/DBM/dbm_special_announce_options.jpg)
 
 Here you can configure all sorts of options.
 
 Now, if you scroll down further, you can configure each special warning type. Remember. type 1 is generic warning (such as GTFO) or "debuff on you". Type 2 is aoe warning such as "aoe damage incoming", "aoe fear incoming" etc that are important but not something that is individual responsiblity and more of a watch out warning. Type 3 is the VERY Important warning that means "do this or you're going to die" or "this is a raid wiping mechanic if you don't interrupt/do this". Type 4 is the "run away" type that means "you need to run and keep running to get/stay safe". Type 5 is the type that only fires if you enter your name into the Notes Feature (https://www.deadlybossmods.com/forum/viewtopic.php?f=7&t=12). Each type has it's own flash, sound, and repeat options. Below you can see these options.
 
-![DBM_SA_Global_Sound_options](http://mysticalos.com/images/DBM/DBM_SA_Global_Sound_options.jpg)
+![dbm_sa_global_sound_options](http://mysticalos.com/images/DBM/dbm_sa_global_sound_options.jpg)
 
 I highlight the sounds in particular since many users don't realize that these global settings can be changed globally and again have been changing them per mod per warning which is grossly inefficient way of customizing DBM.
 
