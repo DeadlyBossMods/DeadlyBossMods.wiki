@@ -33,12 +33,12 @@ Recommended if you like customizing your countdowns for timers or adding flare t
 
 These raid modules exist but currently there are no timewalking raids in these expansions of content yet. That said, even if you don't need warnings or timers to get through these zones, you may be interested in installing them for statistical tracking for transmog runs or something.
 
-# Here is a list of modules you probably do **NOT** want
+# Here is a list of modules that are **NOT** recommended for average user
 
 ### DBM-Interrupts
 ### DBM-SpellTimers
 
-if any of these are installed, they'll work fine, but you may find them annoying in the nature they both create timers/alerts unless you reel them in quite a bit or only use them in niche situations
+These are both really niche plugins that can lead to a lot of unwanted spam if not reeled in and configured specifically for your needs. As such, I generally list these mods as not recommended unless you know what you are doing with them. If you do use either addon, make sure you spend a good amount of time configuring them to meet your specific needs so they don't introduce spammy/intrusive situations that lead to undesirable experience. These are addons designed for power users.
 
 # Here is a list of incompatible modules you **DEFINITELY** do **NOT** want
 
