@@ -10,13 +10,13 @@ Simply click the note button as outlined in screen shot then enter note in edit 
 
 That's not all. Additional options have been added to give a different special alert sound and flash for announcements that have a note containing your player name in it. This means for example you have a healer cd to use on 3rd tantrum on darmac. You can literally configure your tantrum notes to show who's cd each tantrum is, and when it's YOUR turn the flash and sound will be totally different than all the other tantrum announces!
 
-![dbm_notes_special_alert_with_name](http://mysticalos.com/images/DBM/dbm_notes_special_alert_with_name.jpg)
+![dbm_notes_special_announce_with_name](http://mysticalos.com/images/DBM/dbm_notes_special_announce_with_name.jpg)
 
 This option is enabled by default. 
 
 You can configure behavior of notes with name via SA-5 options
 
-![dbm_notes_special_alert_with_name_config](http://mysticalos.com/images/DBM/dbm_notes_special_alert_with_name_config.jpg)
+![dbm_notes_special_announce_with_name_config](http://mysticalos.com/images/DBM/dbm_notes_special_announce_with_name_config.jpg)
 
 You can copy notes from one spec or character to another via the profile drop downs shown in main stats area.
 
