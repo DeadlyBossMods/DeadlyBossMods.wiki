@@ -20,7 +20,7 @@ We've spent the last 3 weeks working hard to get everything finally ready and I 
 
 4. Hop in game, do /dbm and then click "Options" then "Spoken Alerts"
 
-![dbm_voice_pack_option](http://mysticalos.com/images/DBM/dbm_voice_pack_option.jpg)
+![dbm_voice_pack_options](http://mysticalos.com/images/DBM/dbm_voice_pack_options.jpg)
 
 Thats it. Voices are now enabled in all content that supports them.
 
