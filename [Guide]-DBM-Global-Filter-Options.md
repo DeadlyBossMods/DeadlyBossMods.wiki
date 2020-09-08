@@ -1,10 +1,10 @@
-DBM provides SEVERAL global filter options so that you can turn off certain features with a single checkbox and these globals disable those features across all encounters.
+DBM provides SEVERAL global filter options so that you can turn off certain features with a single checkbox and these globals disable those features across all encounters. This is now broken down into 3 section types. DBM features, Blizzard features, and a specific section for privacy controls. Privacy was already covered in the initial setup section so that won't be covered again. Blizzard options are pretty straight forward and for most part most don't find need to really change those options so this guide won't really talk about that either. This page focuses mostly on understanding the DBM feature disables/filters.
 
 Recently a new filter was added and it was decided this new filter should be ON by default. I thought this was perfect time to better write about configuring these filters in case anyone wants to turn the new filter off (such as a raid leader/officer) or explore some of other filters to fine tune their boss mod to provide experience they desire.
 
 Below is a screen shot of the global filters, which you can access by doing "/dbm" slash command then clicking "options" then "Global Disable & Filter Option".
 
-![DBM_Global_Disable_Filters](http://mysticalos.com/images/DBM/DBM_Global_Disable_Filters.jpg)
+![dbm_global_disable_filters](http://mysticalos.com/images/DBM/dbm_global_disable_filters.jpg)
 
 In this example screen shot, the only thing filtered are general TARGET messages. This is a filter added in DBM 7.3.15+ that is on by default. This filters announcements like "debuff on target1, target2, target3" but not messages like "Phase 1" or generic spell announcements that were not deemed important enough to be louder/bigger special announcements. Anything that's a special announce is also not filtered by this, even if it's a target announce.
 
