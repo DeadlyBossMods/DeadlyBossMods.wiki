@@ -3,19 +3,19 @@
 ## [Deadly Boss Mods](https://www.curseforge.com/wow/addons/deadly-boss-mods) (aka DBM-Core)
 This core of any setup. Everything relies on the main download. The main download will also always come with current content dungeons, raids, and world events. Make sure you install version for correct game version. 8.x.x for retail and 1.13.x for classic.
 
-## [VEM Voice Pack](https://www.curseforge.com/wow/addons/dbm-voicepack-vem):
+## [VEM Voice Pack](https://www.curseforge.com/wow/addons/dbm-voicepack-vem)
 I highly recommend any DBM install uses a voice pack. ALL DBM modules are highly optimized for voice pack usage and it helps make all fight warnings become immediately more meaninful. Encounters have so many abilities now that if there are 15 diff spells on a fight the same sounds over and over again can be drowned out and mix together. A voice pack makes there be clear spoken unique warnings for most spells. VEM is the default most up to date one that's ensured to always support latest content, but MANY other voice packs also exist. To learn more about voice packs you can head over to https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-&-Voicepacks
 
-## [DBM-Challenges](https://www.curseforge.com/wow/addons/dbm-challenges):
+## [DBM-Challenges](https://www.curseforge.com/wow/addons/dbm-challenges)
 This is module that contains challenge scenarios such as proving grounds, mage tower, and horrific visions. This mod is recommended for current wow because of how core visions are to 8.3 content. I debated for a good while about whether those mods should have been in base DBM because of that, but it just didn't make sense to put them there when they made more sense to be combined with this mod which already existed for proving grounds and mage tower challenges. It's the kind of content DBM-Challenges was made for. These are for retail only.
 
-## [DBM-Dungeons](https://www.curseforge.com/wow/addons/deadly-boss-mods-dbm-dungeons):
+## [DBM-Dungeons](https://www.curseforge.com/wow/addons/deadly-boss-mods-dbm-dungeons)
 You may want this module if you plan to be running any older dungeons while leveling, or want support for timewalking dungeons. The dungeons for CURRENT expansion are always part of core package so you don't need to download this package for that. These are for retail only.
 
-## [DBM-PvP](https://www.curseforge.com/wow/addons/dbm-pvp):
+## [DBM-PvP](https://www.curseforge.com/wow/addons/dbm-pvp)
 Useful if you do a lot of PVPing. Supports retail and classic.
 
-## [DBM-BC & Vanilla](https://www.curseforge.com/wow/addons/dbm-bc)/[DBM-WoTLK](https://www.curseforge.com/wow/addons/deadly-boss-mods-wotlk)/[DBM-Cataclysm](https://www.curseforge.com/wow/addons/deadly-boss-mods-cataclysm-mods):
+## [DBM-BC & Vanilla](https://www.curseforge.com/wow/addons/dbm-bc)/[DBM-WoTLK](https://www.curseforge.com/wow/addons/deadly-boss-mods-wotlk)/[DBM-Cataclysm](https://www.curseforge.com/wow/addons/deadly-boss-mods-cataclysm-mods)
 You want these if you plan on doing timewalking raids for Black Temple, Ulduar, or Firelands. These raids are not as pushover as typical LFR and mods can be quite helpful. These are for retail only.
 
 # These are media packs that extend available countdown or event sounds
