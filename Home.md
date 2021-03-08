@@ -1,7 +1,3 @@
-## DBM Supporter Benefits Info
-
-[DBM Supporter Benefits Info](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/DBM-Supporter-Benefits-Info)
-
 ## API Docs for Developers:
 
 [ReadMe: Voice Pack Authors](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/ReadMe:-Voice-Pack-Authors)
@@ -31,3 +27,7 @@
 [[Advanced Guide] Custom Chat Tab](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BAdvanced-Guide%5D-Custom-Chat-Tab)
 
 [[Advanced Guide] User Added Sounds](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BAdvanced-Guide%5D-User-Added-Sounds)
+
+## DBM Supporter Benefits Info
+
+[DBM Supporter Benefits Info](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/DBM-Supporter-Benefits-Info)
