@@ -34,7 +34,6 @@ Continued support will always still needed to keep the ball rolling though. Desp
 * __Patreon only takes between 5-10% for their fees, giving most of your support to creators.__
 * Patreon gives access to more support options. You can give as little or as much as you want using more tier options or the custom option to plug in your own support amount. If you want to give 3.54 for some reason, you can.
 * Patreon has clear and defined goals that let users know where DBMs support stands
-* Patreon has better discord integration that allows PER tier discord roles. This allows incrementally better rewards the higher the users sub tier.
 
 **Patreon Cons:**
 * Not everyone likes Patreon, or wants to create a new account for it.
@@ -53,7 +52,7 @@ Continued support will always still needed to keep the ball rolling though. Desp
 * Twitch has less financial options. You can only do subs for 5, 10, or 25, period. This Means no less than 5 dollar options or greater than 25 options and far less options in between as well.
 
 # **Why are you suddenly offering Twitch options?**
-* To be honest, this is always something I thought would be pretty cool, it just wasn't something Twitch supported for addon authors, until now. Twitch just started offering this as an experiment on their side.
+* To be honest, this is always something I thought would be pretty cool, recently the discord integration became better as well.
 * It's good for users to have more options. Especially users who do not have access to Patreon
 
 # **Which should I use?**
