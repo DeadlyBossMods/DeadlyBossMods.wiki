@@ -78,7 +78,7 @@ https://www.paypal.com/cgi-bin/webscr?return=https://wow.curseforge.com/projects
 
 # **Support through Crypto**
 * coinbase wallet @MysticalOS
-**Or directly can send following:**
+### Or directly can send following:
 * ETH/ETC: 0x802F4D831aDA26C06c89f7Dd3F939BD08B4251d0
 * BTC: bc1qphlw8xm6x9t9vx4aq63vtn8e83jw8fjv4089q4
 * DOGE: D6cHUbePXMUpdDNXwKtpchg6R2ntJuFbFk
