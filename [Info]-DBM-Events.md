@@ -29,6 +29,12 @@
   * **ID**: Internal DBM timer ID
   * **Elapsed**: How much time has elapsed
   * **Modified**: How much time has been reduced or extended
+* DBM_SetState
+  * Fired when a state change occurs. Returns;
+  * **Mod**: Mod that fired the event
+  * **ModID**: Mod ID
+  * **Phase**: Number for the current phase
+  * **EncounterID**: Encounter ID if available
 
 ### Warnings
 * DBM_Announce
