@@ -4,7 +4,7 @@ Deadly Boss Mods (commonly referred to as "DBM") is an addon suite that is a col
 # History:
 Deadly Boss Mods was created in 2007 under the name La Vendetta Boss Mods and built for Naxxramus in the Vanilla days by Tandanu (Paul Emmerich) and co author Nitram (Martin Verges), it was then rebranded to Deadly Boss Mods in The Burning Crusade and has retained that branding since.
 
-During Wrath of the Lich King, Tandanu and Nitram stepped away from the project to persue other things, and Adam Williams (MysticalOS) took over and has been maintainer on it since.
+During Wrath of the Lich King, Tandanu and Nitram stepped away from the project to persue other things, and MysticalOS (Adam Williams) took over and has been maintainer on it since.
 
 In 2012, DBM partnered up with Elitist Jerks (owned by Master Games International at the time) to help bring traffic to the site and connect two user communities together. In this time Deadly Boss mods moved from just a hobby of passion to a scaled up full time development project. It was even [trademarked](https://uspto.report/TM/85765755) and recognized as an official brand. During this time, Adam was able to commit to DBM as a full time developer, working from home as he also grew into a more permanent caregiver role for his mother.
 
