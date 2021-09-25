@@ -75,11 +75,3 @@ https://www.twitch.tv/mysticalos/ (click subscribe at top)
 # **Support through Paypal**
 This is a 3rd option if you don't really like "man in the middle" where you can either support a single time or even setup recurring through Paypal. However, this method has zero benefits as there is no way to really setup any kind of automation for it.
 https://www.paypal.com/cgi-bin/webscr?return=https://wow.curseforge.com/projects/deadly-boss-mods?gameCategorySlug=addons&projectID=3358&cn=Add+special+instructions+to+the+addon+author()&business=mysticalos%40icloud.com&bn=PP-DonationsBF:btn_donateCC_LG.gif:NonHosted&cancel_return=https://wow.curseforge.com/projects/deadly-boss-mods?gameCategorySlug=addons&projectID=3358&lc=US&item_name=Deadly+Boss+Mods+(DBM)+(from+curseforge.com)&cmd=_donations&rm=1&no_shipping=1&currency_code=USD
-
-# **Support through Crypto**
-* coinbase wallet @MysticalOS
-## Or directly can send following:
-* ETH/ETC: 0x802F4D831aDA26C06c89f7Dd3F939BD08B4251d0
-* BTC: bc1qphlw8xm6x9t9vx4aq63vtn8e83jw8fjv4089q4
-* DOGE: D6cHUbePXMUpdDNXwKtpchg6R2ntJuFbFk
-* SHIB: 0x802F4D831aDA26C06c89f7Dd3F939BD08B4251d0
