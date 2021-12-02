@@ -1,5 +1,5 @@
 # What is Deadly Boss Mods?:
-Deadly Boss Mods (commonly referred to as "DBM") is an addon suite that is a collection of many sub mods for boss encounters and special events and even quests all over world of warcraft spanning all 15+ years worth of content. It is widely recognized as the most known and [most downloaded](https://curseforge.com/wow/addons) addon for World of Warcraft and has left a massive [presence](https://www.google.com/search?client=safari&rls=en&q=deadly+boss+mods&ie=UTF-8&oe=UTF-8) over the years.
+Deadly Boss Mods (commonly referred to as "DBM") is an addon suite that is a collection of many sub mods for boss encounters and special events and even quests all over world of warcraft spanning all 15+ years worth of content and has established itself as a brand name. It is widely recognized as the most known and [most downloaded](https://curseforge.com/wow/addons) addon for World of Warcraft and has left a massive [presence](https://www.google.com/search?client=safari&rls=en&q=deadly+boss+mods&ie=UTF-8&oe=UTF-8) over the years.
 
 # History:
 Deadly Boss Mods was created in 2007 under the name La Vendetta Boss Mods and built for Naxxramus in the Vanilla days by Paul Emmerich (Tandanu) and co author Martin Verges (Nitram), it was then rebranded to Deadly Boss Mods in The Burning Crusade and has retained that branding since.
