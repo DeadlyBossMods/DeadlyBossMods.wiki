@@ -20,12 +20,13 @@ Voice Pack TOC File:
 	Version 9: Contains media for Eternal Palace
 	Version 10: Has new media for Nyalotha
 	Version 11: Has new media for 9.0 Dungeons and Castle Nathria
+	Version 12: Has new media for 9.2 Sepulcher of the First Ones
 "## X-DBM-Voice-HasCount: 1" Enables voice pack countdown injection. Voice pack supports adding it's own countdown to dbm countdown options.
 
 Example TOC File:
 
 ```
-## Interface: 80300
+## Interface: 90105
 ## Title:|cffffe00a<|r|cffff7d0aDBM|r|cffffe00a>|r |cff69ccf0Voicepack VEM|r
 ## Title-zhCN:|cffffe00a<|r|cffff7d0aDBM|r|cffffe00a>|r |cff69ccf0VEM语音包|r
 ## Title-zhTW:|cffffe00a<|r|cffff7d0aDBM|r|cffffe00a>|r |cff69ccf0VEM語音包|r
@@ -36,7 +37,7 @@ Example TOC File:
 ## X-DBM-Voice: 1
 ## X-DBM-Voice-Name: VEM English Female
 ## X-DBM-Voice-ShortName: VEM
-## X-DBM-Voice-Version: 11
+## X-DBM-Voice-Version: 12
 ## X-DBM-Voice-HasCount: 1
 ```
 
