@@ -76,6 +76,10 @@ https://www.twitch.tv/mysticalos/ (click subscribe at top)
 This is a 3rd option if you don't really like "man in the middle" where you can either support a single time or even setup recurring through Paypal. However, this method has zero benefits as there is no way to really setup any kind of automation for it.
 https://www.paypal.com/cgi-bin/webscr?return=https://wow.curseforge.com/projects/deadly-boss-mods?gameCategorySlug=addons&projectID=3358&cn=Add+special+instructions+to+the+addon+author()&business=mysticalos%40icloud.com&bn=PP-DonationsBF:btn_donateCC_LG.gif:NonHosted&cancel_return=https://wow.curseforge.com/projects/deadly-boss-mods?gameCategorySlug=addons&projectID=3358&lc=US&item_name=Deadly+Boss+Mods+(DBM)+(from+curseforge.com)&cmd=_donations&rm=1&no_shipping=1&currency_code=USD
 
+# **Support through Onlyfans**
+This is another option if you want to support my work this way. It's not likely to include sexual/lewd content and is more a means to simply enable another platform for people to support my work for those who do not wish to use the other available platforms. Just note that this one doesn't come with discord perks. Instead you get to see pics of the geeky redhead that is me.
+https://onlyfans.com/mysticalos
+
 # **Support through Crypto**
 * coinbase wallet @MysticalOS
 ## Or directly can send following:
