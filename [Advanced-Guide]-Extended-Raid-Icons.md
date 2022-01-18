@@ -22,7 +22,7 @@ While I hope for 2 (and hope this adds more pressure to do so), the 1 is more li
 5. Now that textures are properly installed, within the game itself do "/DBM" then click on "options" at top and then "Extra Features" section. Scroll to bottom and the last checkbox should be to enable extended icons.
 6. Upon clicking that, you've now told DBM the textures are installed and from here on it'll tell the infoframe and announce object that it's ok to display these icons when using these features. In addition, some boss mods will now show additional "Set Icon on <spell>" options that weren't visible before. I highly suggest reading caveats though before enabling any boss mod options.
 
-TL/DR:
+# TL/DR:
 1. You can extend icons available in game from a total of 8 to a total of 16 with a little bit of work.
 2. Not everyone can see the icons though if you use them, unless they've also followed same steps to extend them. As such it's really only recommended if it's done as a group effort. This is why it's listed as an advanced feature.
 3. While this remains functional for now, it may not remain so do to fact that it's basically leveraging an unfinished feature blizzard started but never finished. I hope it encourages them to finish it though, as opposed to removing it.
