@@ -19,12 +19,13 @@ In early 2022 VEM became fully integrated into DBM core by default. This means i
 
 ## But I don't want to use VEM how do I turn it off?:
 
+Just disable the VEM sub addon will suffice.
+
+Alternatively you can follow these steps:
 1. Hop in game, do /dbm and then click "Options" then "Spoken Alerts
 
 2. From drop down select "None" for voice pack
 ![dbm_voice_pack_options](http://mysticalos.com/images/DBM/dbm_voice_pack_options.jpg)
-
-**Alternatively, just disable the VEM sub addon.
 
 ## Additional Tips:
 
