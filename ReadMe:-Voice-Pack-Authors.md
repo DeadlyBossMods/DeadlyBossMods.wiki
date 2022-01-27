@@ -20,7 +20,7 @@ Voice Pack TOC File:
 	Version 9: Contains media for Eternal Palace
 	Version 10: Has new media for Nyalotha
 	Version 11: Has new media for 9.0 Dungeons and Castle Nathria
-	Version 12: Has new media for 9.2 Sepulcher of the First Ones
+	Version 12: Has new media for 9.2 Sepulcher of the First Ones and several renames and deleted files ( [See here](https://github.com/DeadlyBossMods/DBM-Voicepack-Demo/commit/78054100b32956449e80505067ce7b0f67ef2e0f) )
 "## X-DBM-Voice-HasCount: 1" Enables voice pack countdown injection. Voice pack supports adding it's own countdown to dbm countdown options.
 
 Example TOC File:
