@@ -15,9 +15,7 @@ In early 2022 VEM became fully integrated into DBM core by default. This means i
 
 ## Here is what you need.
 
-1. Latest DBM version. That's it, you're done. 2 3 and 4 no longer required. although reference number 4 if you want to turn VEM off
-
-Thats it. Voices are now enabled in all content that supports them.
+1. Latest DBM version. That's it, no additional steps are needed anymore.
 
 ## But I don't want to use VEM how do I turn it off?:
 
@@ -25,6 +23,8 @@ Thats it. Voices are now enabled in all content that supports them.
 
 2. From drop down select "None" for voice pack
 ![dbm_voice_pack_options](http://mysticalos.com/images/DBM/dbm_voice_pack_options.jpg)
+
+**Alternatively, just disable the VEM sub addon.
 
 ## Additional Tips:
 
