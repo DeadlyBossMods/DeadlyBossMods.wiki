@@ -11,7 +11,7 @@ Working together, we can focus on the parts we play in bringing something better
 We've spent the last 3 weeks working hard to get everything finally ready and I believe we are pretty much there. As of RIGHT NOW, you can download DBM release version today. Just grab their voice packs directly off curse, and start using these new features immediately. I can't promise there won't be bugs, as it's a very new functionality. If you find any bugs, please report them here.
 
 ## 2022 Update:
-In early 2022 VEM became fully integrated into DBM core by default. This means it's no longer a separate download and Henry (it's maintainer all these years) has been brought into team DBM directly. It's always been felt that DBM+VEM is best way to use DBM and asking users to install them separately resulted in many users who don't read these pages, don't follow social media and don't visit discord simply not knowing this. It is hope that with it integrated and maybe even turned on by default we'll finally see majority of users enjoy this union.
+In early 2022 VEM became fully integrated into DBM core by default. This means it's no longer a separate download and Henry (it's maintainer all these years) has been brought into DBM team directly. It's always been felt that DBM+VEM is best way to use DBM and asking users to install them separately resulted in many users who don't read these pages, don't follow social media and don't visit discord simply not knowing this. It is hope that with it integrated and maybe even turned on by default we'll finally see majority of users enjoy this union.
 
 ## Here is what you need.
 
