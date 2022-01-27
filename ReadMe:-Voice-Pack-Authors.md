@@ -9,19 +9,19 @@ Voice Pack TOC File:
 
 "## X-DBM-Voice-Version" should be a single number identifying whether or not the voice pack is new enough to enable special warning sound filter.
 
-Version 1: Contains All files in Highmaul currently present in DBM 6.0.10
-Version 2: Contains All files in Highmaul currently present in DBM 6.0.11 and 6.0.12
-Version 3: Contains "Interrupt 5" sound file for Blackrock Foundry Release. DBM 6.0.14
-Version 4: Contains thogar sounds for blackrock foundry.
-Version 5: Contains media for Hellfire Citadel
-Version 6: Contains media for Emerald Nightmare
-Version 7: Contains media for Nighthold
-Version 8: Contains media for Antorus
-Version 9: Contains media for Eternal Palace
-Version 10: Has new media for Nyalotha
-Version 11: Has new media for 9.0 Dungeons and Castle Nathria
-Version 12: Has new media for 9.2 Sepulcher of the First Ones and several renames and deleted files ( [See here](https://github.com/DeadlyBossMods/DBM-Voicepack-Demo/commit/78054100b32956449e80505067ce7b0f67ef2e0f) )
-"## X-DBM-Voice-HasCount: 1" Enables voice pack countdown injection. Voice pack supports adding it's own countdown to dbm countdown options.
+* Version 1: Contains All files in Highmaul currently present in DBM 6.0.10
+* Version 2: Contains All files in Highmaul currently present in DBM 6.0.11 and 6.0.12
+* Version 3: Contains "Interrupt 5" sound file for Blackrock Foundry Release. DBM 6.0.14
+* Version 4: Contains thogar sounds for blackrock foundry.
+* Version 5: Contains media for Hellfire Citadel
+* Version 6: Contains media for Emerald Nightmare
+* Version 7: Contains media for Nighthold
+* Version 8: Contains media for Antorus
+* Version 9: Contains media for Eternal Palace
+* Version 10: Has new media for Nyalotha
+* Version 11: Has new media for 9.0 Dungeons and Castle Nathria
+* Version 12: Has new media for 9.2 Sepulcher of the First Ones and several renames and deleted files ( [See here](https://github.com/DeadlyBossMods/DBM-Voicepack-Demo/commit/78054100b32956449e80505067ce7b0f67ef2e0f) )
+* "## X-DBM-Voice-HasCount: 1" Enables voice pack countdown injection. Voice pack supports adding it's own countdown to dbm countdown options.
 
 Example TOC File:
 
