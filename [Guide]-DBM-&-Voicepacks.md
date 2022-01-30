@@ -24,7 +24,7 @@ Just disabling the VEM sub addon will suffice.
 Alternatively you can follow these steps:
 1. Hop in game, do /dbm and then click "Options" then "Spoken Alerts
 
-2. From drop down select "None" for voice pack
+2. From drop down select "None" for "Set voice pack for spoken alerts"
 ![dbm_voice_pack_options](http://mysticalos.com/images/DBM/dbm_voice_pack_options.jpg)
 
 ## Additional Tips:
