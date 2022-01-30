@@ -29,12 +29,13 @@
   * **ID**: Internal DBM timer ID
   * **Elapsed**: How much time has elapsed
   * **Modified**: How much time has been reduced or extended
-* DBM_SetState
+* DBM_SetStage
   * Fired when a state change occurs. Returns;
   * **Mod**: Mod that fired the event
   * **ModID**: Mod ID
   * **Phase**: Number for the current phase
   * **EncounterID**: Encounter ID if available
+  * **Phase Total**: Total number of times SetStage has been called since combat start
 
 ### Warnings
 * DBM_Announce
