@@ -11,9 +11,13 @@ Working together, we can focus on the parts we play in bringing something better
 We've spent the last 3 weeks working hard to get everything finally ready and I believe we are pretty much there. As of RIGHT NOW, you can download DBM release version today. Just grab their voice packs directly off curse, and start using these new features immediately. I can't promise there won't be bugs, as it's a very new functionality. If you find any bugs, please report them here.
 
 ## 2022 Update:
-In early 2022 VEM became fully integrated into DBM core by default. This means it's no longer a separate download and Henry (its maintainer all these years) has been brought into the DBM team directly. It's always been felt that DBM with a voice pack like VEM is best way to use DBM since raids have so many more mechanics now and voice packs make the sounds more reliable than just a bunch of "beware" and "pvpflag" alerts.
+Voice pack support has been around in official DBM since Warlords of Draenor, yet so very few knew about feature. Asking users to install voice packs separately resulted low exposure. This is largely due to fact that most don't read these pages, don't follow social media and don't visit discord. Most users simply download DBM's core packages and leave it at that.
 
-Asking users to install voice packs separately resulted in many users being unaware of this fact. This is largely do to fact that most don't read these pages, don't follow social media and don't visit discord. Most users simply download DBM's core packages and leave it at that. It is hope that with VEM integrated and turned on by default, we'll finally see majority of users enjoy this union and experience better raiding with carefully hand crafted audio that isn't ultra repetitive or noisy but instead focuses on precision and a better experience overall.
+In early 2022 VEM became fully integrated into DBM core by default to solve the exposure problem. This means it's VEM is no longer a separate download and Henry (its maintainer all these years) has been brought into the DBM team directly.
+
+It's always been felt that DBM with a voice pack like VEM is best way to use DBM, since very single alert has voice alert carefully selected by Adam (MysticalOS) personally to maximize effectiveness of that alert. Raids have so many more mechanics now and voice packs make the sounds more reliable than just a bunch of "beware" and "pvpflag" alerts, all while being softer on ears and less repetitive.
+
+It is hope that with VEM integrated and turned on by default, we'll finally see majority of users enjoy this union and experience better raiding with carefully hand crafted audio that isn't ultra repetitive or noisy but instead focuses on precision and a better experience overall. So before you quickly turn feature off, give it a shot and try VEM (or another voice pack that fits your ears better).
 
 ## Here is what you need to use default voice pack "VEM".
 
