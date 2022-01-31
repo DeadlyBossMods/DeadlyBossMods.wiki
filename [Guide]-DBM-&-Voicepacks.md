@@ -24,14 +24,16 @@ In early 2022 VEM became fully integrated into DBM core by default. This means i
 1. Green area shows you where you can choose a different voice pack from detected installed packs, or disable it completely by setting to "None"
 2. Orange area lets you control which types of alerts you hear voice pack messages for. By default it replaces everything but custom sounds set on specific special announces but you can fine tune it to your needs _(ie for example you can uncheck it for special announce types 3 and 4 and then still hear 'airhorn' and run 'away little girl' sounds for the higher priority alerts)_
 3. The red area is for advanced users.
-3-1. First option makes it so even if you have options turned off in settings from showing any alert at all, you still hear spoken alerts for ALL alerts. It's highly recommended NOT to enable this option unless you're a raid leader or "21st raider" and wanting your PoV to tell you everything going on without spamming up screen with text alerts for everything going on.
-3-2. Second option is a way to say "I like voice pack alerts, but I don't want using them to mute the default ones, I want to actually hear both for all incoming alerts I have voice packs enabled for".
+* 3-1. First option makes it so even if you have options turned off in settings from showing any alert at all, you still hear spoken alerts for ALL alerts. It's highly recommended NOT to enable this option unless you're a raid leader or "21st raider" and wanting your PoV to tell you everything going on without spamming up screen with text alerts for everything going on.
+* 3-2. Second option is a way to say "I like voice pack alerts, but I don't want using them to mute the default ones, I want to actually hear both for all incoming alerts I have voice packs enabled for".
 
 ## But I don't want to use VEM how do I turn it off?:
 
-Just disabling the VEM sub addon will suffice.
+Just disabling the VEM sub addon (shown in screen shot below) will suffice if you have no other voice packs installed other than one that comes with DBM.
 
-Alternatively, you can use dropdown in the green area of screen shot, discussed above
+![dbm_voice_pack_options](http://mysticalos.com/images/DBM/dbm_disable_vem.jpg)
+
+Alternatively, you can use dropdown in the green area of screen shot, discussed above.
 
 ## Additional Tips:
 
