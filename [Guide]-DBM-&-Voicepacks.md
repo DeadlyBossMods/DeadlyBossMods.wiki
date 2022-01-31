@@ -13,23 +13,29 @@ We've spent the last 3 weeks working hard to get everything finally ready and I 
 ## 2022 Update:
 In early 2022 VEM became fully integrated into DBM core by default. This means it's no longer a separate download and Henry (its maintainer all these years) has been brought into the DBM team directly. It's always been felt that DBM+VEM is best way to use DBM and asking users to install them separately resulted in many users being unaware of this fact. This is largely do to fact that most don't read these pages, don't follow social media and don't visit discord. Most users simply download DBM's core packages and leave it at that. It is hope that with VEM integrated and turned on by default, we'll finally see majority of users enjoy this union.
 
-## Here is what you need.
+## Here is what you need to use default voice pack "VEM".
 
 1. Latest DBM version. That's it, no additional steps are needed anymore.
+
+## Configuring DBM Voice Packs:
+
+![dbm_voice_pack_options](http://mysticalos.com/images/DBM/dbm_vp_options.jpg)
+
+1. Green area shows you where you can choose a different voice pack from detected installed packs, or disable it completely by setting to "None"
+2. Orange area lets you control which types of alerts you hear voice pack messages for. By default it replaces everything but custom sounds set on specific special announces but you can fine tune it to your needs _(ie for example you can uncheck it for special announce types 3 and 4 and then still hear 'airhorn' and run 'away little girl' sounds for the higher priority alerts)_
+3. The red area is for advanced users.
+3-1. First option makes it so even if you have options turned off in settings from showing any alert at all, you still hear spoken alerts for ALL alerts. It's highly recommended NOT to enable this option unless you're a raid leader or "21st raider" and wanting your PoV to tell you everything going on without spamming up screen with text alerts for everything going on.
+3-2. Second option is a way to say "I like voice pack alerts, but I don't want using them to mute the default ones, I want to actually hear both for all incoming alerts I have voice packs enabled for".
 
 ## But I don't want to use VEM how do I turn it off?:
 
 Just disabling the VEM sub addon will suffice.
 
-Alternatively you can follow these steps:
-1. Hop in game, do /dbm and then click "Options" then "Spoken Alerts
-
-2. From drop down select "None" for "Set voice pack for spoken alerts"
-![dbm_voice_pack_options](http://mysticalos.com/images/DBM/dbm_voice_pack_options.jpg)
+Alternatively, you can use dropdown in the green area of screen shot, discussed above
 
 ## Additional Tips:
 
-1. There are many more 3rd party voice packs available. You can find some of them with this search: [Search Curse](https://www.curseforge.com/wow/addons/search?search=dbm+voice)
+1. There are many more 3rd party voice packs available. You can find some of them with this search: [Search Curse](https://www.curseforge.com/wow/addons/search?search=dbm+voice) or [Search Curse 2](https://www.curseforge.com/wow/addons/search?search=dbm+vem)
 
 2. DBM has an option to automatically mute special warning sounds for alerts that also have voice warnings. You can find option to disable this behavior in additional options visible below where you select voice pack above.
 
