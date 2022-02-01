@@ -9,7 +9,7 @@ Unfortunately, textures can't automatically be installed for you as it's not tec
 Even beyond that, any icon option within a boss mod also has options that use the extended icons off by default and will require careful consideration when enabling. This is because no one else can see icons either unless they too install the textures for them.
 
 # Is this an exploit?
-It's technically not an exploit and I don't see it resulting in any player actions but more than likely one of two situations will occur. However, Blizzard could break this at any time.
+It's technically not an exploit and I don't see it resulting in any player actions but more than likely one of two situations will occur.
 1. Blizzard could remove the code that allows referencing to icons 9-16 in first place.
 2. Blizzard will finish the api and actually add the missing textures themselves (in some form).
 While I hope for 2 (and hope this adds more pressure to do so), the 1 is more likely
