@@ -25,4 +25,4 @@ While I hope for 2 (and hope this adds more pressure to do so), the 1 is more li
 # TL/DR:
 1. You can extend icons available in game from a total of 8 to a total of 16 with a little bit of work.
 2. Not everyone can see the icons though if you use them, unless they've also followed same steps to extend them. As such it's really only recommended if it's done as a group effort. This is why it's listed as an advanced feature.
-3. While this remains functional for now, it may not remain so do to fact that it's basically leveraging an unfinished feature blizzard started but never finished. I hope it encourages them to finish it though, as opposed to removing it.
+3. While this remains functional for now, it may not remain so due to fact that it's basically leveraging an unfinished feature blizzard started but never finished. I hope it encourages them to finish it though, as opposed to removing it.
