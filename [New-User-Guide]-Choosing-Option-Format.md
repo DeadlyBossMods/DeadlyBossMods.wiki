@@ -22,7 +22,7 @@ This makes DBM sort options by ability. Below you'll see two images. First one s
 This option considers that assists and raid leaders might still prefer raid icons to all be bundled together to make sure they can see all options together and make sure there are no selected conflicts. If enabled, icons will NOT be grouped by spell like rest of options and appear all together at bottom of a boss mod.
 ![dbm_sortbyspell_iconsgrouped.jpg](http://mysticalos.com/images/DBM/dbm_sortbyspell_iconsgrouped.jpg)
 
-# Third option (Auto expand group by spell options) if it is turned on. This is **OFF** by default.
+# Third option (Auto expand group by spell options) if it is turned on. This is **OFF** by default on retail but **ON** by default on Classic Vanilla and Classic TBC (Main explanation for that is, a LOT of spells in classic didn't have tooltips yet, so showing collapsed by default with no spell descriptions made little sense).
 When this option is enabled, then when you open a mod, every single spell is expanded by default. You may prefer this over being presented with spell descriptions first that also requires an extra click to see options.
 ![dbm_sortbyspell_allexpanded.jpg](http://mysticalos.com/images/DBM/dbm_sortbyspell_allexpanded.jpg)
 
