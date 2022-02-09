@@ -14,6 +14,8 @@
 
 [[New User Guide] Initial Setup Tips](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BNew-User-Guide%5D-Initial-Setup-Tips)
 
+[[New User Guide] Choosing Option Format](https://github.com/DeadlyBossMods/DBM-Retail/wiki/%5BNew-User-Guide%5D-Choosing-Option-Format)
+
 [[Guide] DBM Nameplate Auras](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-Nameplate-Auras)
 
 [[Guide] DBM Global Filter Options](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-Global-Filter-Options)
