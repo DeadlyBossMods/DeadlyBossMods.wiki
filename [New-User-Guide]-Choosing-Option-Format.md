@@ -7,4 +7,4 @@ This guide will show pictures of what each option does and help you choose best 
 
 # Options
 To start, here is where the options found and what they are (with more likely added in future). What each does will be explained in detail with further pictures below.
-![dbm_sortbyspell_options.jpg](http://mysticalos.com/images/DBM/dbm_sortbyspell_options.jpg)
+![dbm_sortbyspell_uioptions.jpg](http://mysticalos.com/images/DBM/dbm_sortbyspell_uioptions.jpg)
