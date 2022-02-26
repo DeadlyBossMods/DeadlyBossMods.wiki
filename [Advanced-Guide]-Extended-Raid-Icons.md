@@ -1,3 +1,6 @@
+# Feb 2022 Update:
+Blizzard chose took option 1 (as predicted) and decided to remove the half finished feature instead of finishing it. RIP icons 9-16 which existed in code for many years, but second an addon tried to finish code with actual art, blizz murdered the code they themselves created :\. As such, it's no longer possible to extend icons beyond 8. Leaving this article mostly for historical reference.
+
 # History:
 For many years, the wow api has actually supported up to 16 raid icons internally in it's code. The combat log was updated so bitflag could include more than 8, the api actually supports and understands icon coords for 9-16 on UI-RaidTargetingIcons.tga and the ui even understands UI-RaidTargetingIcon_%d 9-16. The only thing missing really, are the actual textures. Why blizzard never finished this is beyond me. They've left it in a near complete state for years.
 
