@@ -45,10 +45,6 @@ Alternatively, you can use dropdown in the green area of screen shot, discussed 
 
 1. There are many more 3rd party voice packs available. You can find some of them with this search: [Search Curse](https://www.curseforge.com/wow/addons/search?search=dbm+voice) or [Search Curse 2](https://www.curseforge.com/wow/addons/search?search=dbm+vem)
 
-2. DBM has an option to automatically mute special warning sounds for alerts that also have voice warnings. You can find option to disable this behavior in additional options visible below where you select voice pack above.
-
-3. You can also find an option to globally enable ALL voices regardless of individual options within each mod, if you so choose.
-
 ## Want to make your own voice pack?:
 
 [ReadMe: Voice Pack Authors](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/ReadMe:-Voice-Pack-Authors)
