@@ -1,6 +1,6 @@
 Supporting DBM helps me continue to focus on DBM full time with unparalleled dedication while also enabling me to be a most available caregiver to mother. This journey has had many ups and downs, but it's because of you that I've been able to keep going for so long. I could not do this without all of you.
 
-Continued support will always still needed to keep the ball rolling though. Despite last years huge surge, most of that surge is long gone and all eaten away by a mountain of medical costs. Many supported me when my health was in need and I'll always be greatful for those that supported me through that. However, the great majority of that support was for me (and not DBM) and very short term, from those who read my story. Now, I need people to continue support and believe in the work that I do, for the long haul. Lets keep making DBM together for years to come. Join the discord, sport your discord support rank and enter discussion with myself and other members of this great and large DBM community in both public and private supporters channels. :)
+Continued support will always still needed to keep the ball rolling though. Despite last years huge surge, most of that surge is long gone and all eaten away by a mountain of medical costs. Many supported me when my health was in need and I'll always be grateful for those that supported me through that. However, the great majority of that support was for me (and not DBM) and very short term, from those who read my story. Now, I need people to continue support and believe in the work that I do, for the long haul. Let's keep making DBM together for years to come. Join the discord, sport your discord support rank and enter discussion with myself and other members of this great and large DBM community in both public and private supporters channels. :)
 
 # **Here is a break down of supporter benefits**
 
@@ -27,7 +27,7 @@ Continued support will always still needed to keep the ball rolling though. Desp
 
 **Artifact (Patreon)**
 * Includes benefits of previous ranks, but with "Artifact" supporter color on DBM Discord server
-* In addition, you will also gain contributor rank in discord and have access to and be able to take part in behind the scenes development conversations and your opinion in this conversaitons will matter strongly.
+* In addition, you will also gain contributor rank in discord and have access to and be able to take part in behind the scenes development conversations and your opinion in this conversations will matter strongly.
 
 # **What are differences between supporting on Patreon and supporting on Twitch?**
 **Patreon Pros:**
@@ -83,3 +83,7 @@ https://www.paypal.com/cgi-bin/webscr?return=https://wow.curseforge.com/projects
 * BTC: bc1qphlw8xm6x9t9vx4aq63vtn8e83jw8fjv4089q4
 * DOGE: D6cHUbePXMUpdDNXwKtpchg6R2ntJuFbFk
 * SHIB: 0x802F4D831aDA26C06c89f7Dd3F939BD08B4251d0
+
+# **Support through going solar**
+Now is a great time to go solar and turn your electric bill into an investment. Build a system that replaces electric bill with equal or less solar finance payment instead so your monthly is the same but instead of giving that money to utility, you're putting it toward an investment that adds value to your home and protects you against grid failures and rising energy costs. Consultation is free and no commitment to buy just talking to someone.
+https://join.gosunpro.com/tBcfwMBNJcBHM6ft9
