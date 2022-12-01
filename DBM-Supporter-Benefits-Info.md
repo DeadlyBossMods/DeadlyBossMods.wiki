@@ -9,27 +9,27 @@ Continued support will always still needed to keep the ball rolling though. Desp
 * Access to Supporter only discord channel on DBM Discord, which may have additional DBM status updates and conversations.
 * You gain the ability to embed links on DBM Discord Server.
 
-**Rare (Patreon):**
+**Rare (Patreon)/Rare Discord Supporter:**
 * Includes benefits of uncommon rank, but with "Rare" supporter color on DBM Discord server
 * In addition, if you are a Discord Nitro user, you can use cross server emoji on DBM Discord.
 
-**Rare Titanforge (Patreon)/ Twitch Subscriber (Tier 1+):**
+**Rare Titanforge (Patreon)/Rare Titanforge Discord Supporter/Twitch Subscriber (Tier 1+):**
 * Includes benefits of previous ranks
 * In addition, you can also embed files/images in Discord (great for the gifs/memes channel)
 * Access to twitch emotes, including access to them on any discord server. (Twitch only)
 
-**Epic (Patreon)/ Twitch Subscriber (Tier 2+):**
+**Epic (Patreon)/Epic Discord Supporter/Twitch Subscriber (Tier 2+):**
 * Includes benefits of previous ranks, but with "Epic" supporter color on DBM Discord server
 * In addition, if you're a twitch streamer, your stream will be advertised by bumping you to top of the Discord user list with LIVE role any time you're live.
 
-**Legendary (Patreon)/ Twitch Subscriber (Tier 3+):**
+**Legendary (Patreon)/Legendary Discord Supporter/Twitch Subscriber (Tier 3+):**
 * Includes benefits of previous ranks, but with "Legendary" supporter color on DBM Discord server
 
-**Artifact (Patreon)**
+**Artifact (Patreon)/Rare Discord Supporter**
 * Includes benefits of previous ranks, but with "Artifact" supporter color on DBM Discord server
 * In addition, you will also gain contributor rank in discord and have access to and be able to take part in behind the scenes development conversations and your opinion in this conversations will matter strongly.
 
-# **What are differences between supporting on Patreon and supporting on Twitch?**
+# **What are differences between supporting on Patreon, Twitch, and Discord?**
 **Patreon Pros:**
 * __Patreon only takes between 5-10% for their fees, giving most of your support to creators.__
 * Patreon gives access to more support options. You can give as little or as much as you want using more tier options or the custom option to plug in your own support amount. If you want to give 3.54 for some reason, you can.
@@ -38,18 +38,23 @@ Continued support will always still needed to keep the ball rolling though. Desp
 **Patreon Cons:**
 * Not everyone likes Patreon, or wants to create a new account for it.
 * Patreon is blocked in some countries (like China)
-* User has no control at all over billing date. It's always 1st of month, period. If you don't have funds on 1st Patreon will keep retrying throughout month, but people don't like this lack of control.
 
 **Twitch Pros:**
 * Twitch gives access to Twitch only features (like emotes).
-* Twitch integrates directly with Twitch client/curseforge, the number 1 platform for Addon distribution. This means you probably already have an account. The sub button will literally appear on addon page on client.
 * **If you have Amazon prime, you are provided with 1 free once a month sub at NO ADDITIONAL COST to you. If you aren't using your free sub for another author or streamer, you can use it on DBM and not let it go to waste. Caveat, it doesn't auto renew, so you have to use it manually once a month**.
-* Twitch lets you control when you are billed. If you sub on 5th, you are billed every month on 5th.
 * Users who don't have access to Patreon do to country blocks can offer their support via Twitch
 
 **Twitch Cons:**
 * __Twitch takes about 50% of your support amount for their fees (ouch). A lot less of your support actually reaches the creator.__
 * Twitch has less financial options. You can only do subs for 5, 10, or 25, period. This Means no less than 5 dollar options or greater than 25 options and far less options in between as well.
+
+**Discord Pros:**
+* You don't a Twitch or Patreon account. Just use the discord account you already have to support DBM through Discord.
+* Users who don't have access to Patreon do to country blocks can offer their support via Discord
+
+**Discord Cons:**
+* Doesn't grant any off discord features like Twitch and Patreon do. Twitch gives emotes usable all over twitch and patreon enables reading patreon blog posts (which I make a point NOT to post very often because I try to post most updates directly to Discord for all sub types)
+* It's a brand new feature that's bound to have quirks with it's rollout.
 
 # **Why are you suddenly offering Twitch options?**
 * To be honest, this is always something I thought would be pretty cool, recently the discord integration became better as well.
