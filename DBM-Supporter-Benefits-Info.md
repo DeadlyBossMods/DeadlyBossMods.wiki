@@ -1,6 +1,6 @@
 Many supported me when my health was in need and I'll always be grateful for those that helped me through that. There were a lot of you that didn't even use DBM anymore (or never did) that came to support short term during that. It's something I never asked for and will never forget.
 
-As for those of you that continue to support. Your continued support means you truly believe in my work, for the long haul. It's because of all of you that I continue to work hard for all of you to keep making DBM for years to come. You allow me to continue focusing on DBM full time with unparalleled dedication. This journey has had many ups and downs, but it's because of you that I've been able to keep going for so long. I could not do this without all of you.
+As for those of you that continue to support. Your continued support means you truly believe in my work, for the long haul. It's because of all of you that I continue to work hard for all of you to keep making DBM for years to come. You allow me to continue focusing on DBM with unparalleled dedication. This journey has had many ups and downs, but it's because of you that I've been able to keep going for so long. I could not do this without all of you.
 
 Also, don't forget to join the discord, sport your discord support rank and enter discussion with myself and other members of this great and large DBM community in both public and private supporters channels. :)
 
