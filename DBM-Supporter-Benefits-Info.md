@@ -1,6 +1,8 @@
-Supporting DBM helps me continue to focus on DBM full time with unparalleled dedication while also enabling me to be a most available caregiver to mother. This journey has had many ups and downs, but it's because of you that I've been able to keep going for so long. I could not do this without all of you.
+Many supported me when my health was in need and I'll always be grateful for those that helped me through that.
 
-Continued support will always still needed to keep the ball rolling though. Despite last years huge surge (2018-2019), most of that surge is long gone and all eaten away by a mountain of medical costs. Many supported me when my health was in need and I'll always be grateful for those that supported me through that. However, the great majority of that support was for me (and not DBM) and very short term, from those who read my story. Now, I need people to continue support and believe in the work that I do, for the long haul. Let's keep making DBM together for years to come. Join the discord, sport your discord support rank and enter discussion with myself and other members of this great and large DBM community in both public and private supporters channels. :)
+Continued support means you support and believe in my work, for the long haul. This lets me work hard for all of you to keep making DBM together for years to come. Allow me to continue focusing on DBM full time with unparalleled dedication. This journey has had many ups and downs, but it's because of you that I've been able to keep going for so long. I could not do this without all of you.
+
+Also, don't forget to join the discord, sport your discord support rank and enter discussion with myself and other members of this great and large DBM community in both public and private supporters channels. :)
 
 # **Here is a break down of supporter benefits**
 
