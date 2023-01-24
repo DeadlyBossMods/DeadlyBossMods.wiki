@@ -79,7 +79,7 @@ https://www.patreon.com/deadlybossmods (click "become a patron)
 # **Support on Twitch:**
 https://www.twitch.tv/mysticalos/ (click subscribe at top)
 
-# Support directly through Discord:**
+# **Support directly through Discord:**
 https://discord.gg/deadlybossmods (once there look for option to subscribe)
 
 # **Support through Paypal**
