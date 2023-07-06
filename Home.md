@@ -8,6 +8,8 @@
 
 [[Info] HudMap & DBM](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BInfo%5D-HudMap-&-DBM)
 
+[Weak Aura option Key Migration](https://github.com/DeadlyBossMods/DBM-Retail/wiki/DBM-Option-Key-Migration-List)
+
 ## Usage Docs for Users:
 
 [[New User Guide] What Modules are for you?](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BNew-User-Guide%5D-What-Modules-are-for-you)
