@@ -1,4 +1,4 @@
-This is list of option keys that were changed in latest release to facilitate better unified WA compatability going forward when the DBM and BW triggers are merged in Weak Auras addon. If you made weak auras targeting DBM callbacks using old spellids, use this list to migrate them so that your Weak aura is compatible with both addons in an upcoming Weak auras addon update
+This is list of option keys that were changed in latest release (https://github.com/DeadlyBossMods/DBM-Retail/commit/3f582157ccda4c8dd2264ba19816d344eea48195) to facilitate better unified WA compatability going forward when the DBM and BW triggers are merged in Weak Auras addon. If you made weak auras targeting DBM callbacks using old spellids, use this list to migrate them so that your Weak aura is compatible with both addons in an upcoming Weak auras addon update
 
 ### Old Key on left, new key on right
 # Aberrus
