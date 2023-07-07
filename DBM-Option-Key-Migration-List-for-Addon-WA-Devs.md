@@ -63,3 +63,7 @@ This is list of option keys that were changed in latest release (https://github.
 **Raszageth**
 * [377658] = 395906
 * [378829] = 377497
+
+# In addition, following changes have also been made
+* If you were using timer text on any CD timer, the "~" is now stripped from text in callback handler. This makes it easier to match timer text. Note, it's still strongly discouraged to use text matching when you can use ID/key and count to match specific timers instead.
+* In current and future mods, the option key for encounter journal keys will now use journal Id number with a "-" in front of it instead of the old "ejXXXX" format of before. Old mods remain unchanged.
