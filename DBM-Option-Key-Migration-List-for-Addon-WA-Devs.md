@@ -47,7 +47,7 @@ This is list of option keys that were changed in latest release (https://github.
 * [374043] = 374038
 
 **Sennarth**
-* ["ej24899"] = -24899 (NYI, Don't migrate this one yet)
+* ["ej24899"] = -24899
 * [373027] = 373048
 
 **Kurog Grimtotem**
