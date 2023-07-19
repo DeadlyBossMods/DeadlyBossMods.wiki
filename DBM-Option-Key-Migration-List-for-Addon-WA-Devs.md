@@ -67,3 +67,10 @@ This is list of option keys that were changed in latest release (https://github.
 # In addition, following changes have also been made
 * If you were using timer text on any CD timer, the "~" is now stripped from text in callback handler. This makes it easier to match timer text. Note, it's still strongly discouraged to use text matching when you can use ID/key and count to match specific timers instead.
 * In current and future mods, the option key for encounter journal keys will now use journal Id number with a "-" in front of it instead of the old "ejXXXX" format of before. Old mods are migrated on case by case basis. If anything becomes current content in timewalking or M+, it'll be migrated to -1234 format.
+
+* Timer "type" has been simplified.
+1. "cd" = any timer that's a cooldown. straight forward
+2. "stage" = any timer that's for a stage such as stage ending, next stage, Rp timers, or combat begins/warmup timers.
+3. "target" = any timer that is for an event or debuff affecting a specific target such as "debuff on playername" timer or "debuff fades" timer which is basically same thing but for self.
+4. "cast" = any timer that's for either an incoming cast, or an active cast channel such as a cast bar for incoming frostbolt or a cast bar for a channeled whirlwind
+5. "pull", "break", and "berserk" have own classifications now and is pretty straight forward.
