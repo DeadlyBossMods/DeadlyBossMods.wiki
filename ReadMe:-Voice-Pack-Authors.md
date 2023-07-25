@@ -29,9 +29,10 @@ Voice Pack TOC File:
 Example TOC File:
 
 ```
-## Interface: 100005
-## Interface-Wrath: 30401
+## Interface: 100105
 ## Interface-Classic: 11403
+## Interface-BCC: 20504
+## Interface-Wrath: 30402
 ## Title:|cffffe00a<|r|cffff7d0aDBM Media|r|cffffe00a>|r |cff308530Voicepack VEM|r
 ## Title-ruRU:|cffffe00a<|r|cffff7d0aDBM Media|r|cffffe00a>|r |cff308530Голосовой пакет VEM|r
 ## Title-koKR:|cffffe00a<|r|cffff7d0aDBM Media|r|cffffe00a>|r |cff308530음성팩 VEM|r
