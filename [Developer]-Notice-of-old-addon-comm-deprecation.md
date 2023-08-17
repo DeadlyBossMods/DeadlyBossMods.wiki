@@ -2,7 +2,6 @@
 DBM changed it's addon comms 6 months ago from using addon prefix "D4" to "D5" due to a massive shakeup of args with primary focus to allow more robust and having more granular control over comm version on certain features using the new "protocol version" arg at start of comms. Below is full list of prefix changes for each game flavor
 * Retail: "D4" to "D5"
 * Classic Era/Vanila: "D4C" to "D5C"
-* Classic BC: "D4BC" to "D5BC"
 * Classic Wrath: "D4WC" to "D5WC"
 
 The protocol version for most features is still at 1 (such as pull timers) but some features are already using higher ones so depending on what comm you want to read or send, you may have to check the args and protocol version of it to make sure you match things up properly. Going forward, DBM will never have a need to move prefix again even if args change for any reason thanks to the first arg always being protocol version which will allow any future changes to be smooth.
