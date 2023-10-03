@@ -91,6 +91,3 @@ https://github.com/sponsors/MysticalOS
 
 # **Support through twitter/X**
 https://twitter.com/deadlybossmods/superfollows
-
-# **Support through Crypto**
-* coinbase wallet @MysticalOS
