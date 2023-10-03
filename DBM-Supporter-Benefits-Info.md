@@ -89,14 +89,8 @@ https://www.paypal.com/cgi-bin/webscr?return=https://wow.curseforge.com/projects
 # **Support through Github**
 https://github.com/sponsors/MysticalOS
 
+# **Support through twitter/X**
+https://twitter.com/deadlybossmods/superfollows
+
 # **Support through Crypto**
 * coinbase wallet @MysticalOS
-## Or directly can send following:
-* ETH/ETC: 0x802F4D831aDA26C06c89f7Dd3F939BD08B4251d0
-* BTC: bc1qphlw8xm6x9t9vx4aq63vtn8e83jw8fjv4089q4
-* DOGE: D6cHUbePXMUpdDNXwKtpchg6R2ntJuFbFk
-* SHIB: 0x802F4D831aDA26C06c89f7Dd3F939BD08B4251d0
-
-# **Support through going solar**
-Now is a great time to go solar and turn your electric bill into an investment. Build a system that replaces electric bill with equal or less solar finance payment instead so your monthly is the same but instead of giving that money to utility, you're putting it toward an investment that adds value to your home and protects you against grid failures and rising energy costs. Consultation is free and no commitment to buy just talking to someone.
-https://join.gosunpro.com/tBcfwMBNJcBHM6ft9
