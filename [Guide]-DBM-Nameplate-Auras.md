@@ -10,15 +10,16 @@ If you don't want to use feature at all, then you can disable it completely with
 ![dbm_nameplate_disable](http://mysticalos.com/images/DBM/dbm_nameplate_disable.jpg)
 
 # Ability Cooldown Icons
+### Summery
 Nameplate icons for ability cooldowns is latest nameplate feature to be added to DBM. For a while it was a Plater exclusive feature for end of Season 1 Dragonflight and entirety of Season 2. Season 3 Dragonflight and beyond, the feature is now expanded to ALL nameplate addons (including stock blizzard plates).
 If you are a plater user it's still in same place it always was and still configured there. If you already have this setup through plater than there are no real changes for you.
 
-**What it does:**
+### What it does:
 Certain DBM cooldown timers will also (or instead) use nameplates to display ability CDs directly on a targets. Here are two example pictures to show it in action. First on trash and another on a boss. It's strongest effectiveness is on multi target trash pulls or boss fights with adds that have their own CDs separate from the main boss.
 ![Trash Cooldown Icon Example](http://mysticalos.com/images/DBM/dbm_nameplate_example2.jpg)
 ![Boss cooldown Icon example](http://mysticalos.com/images/DBM/dbm_nameplate_example1.jpg)
 
-**How to configure it:**
+### How to configure it:
 Below you will see configuration for both DBM and Plater. For DBM you will refer to top image entirely. For Plater you'll refer to second image for configuring it. Note that if it's disabled in plater but enabled in DBM, it'll print a message notifying you to either enable it in Plater or disable it in DBM. This is to ensure that Plater users are notified it exists (since it defaults to off in Plater).
 ![DBM Nameplate Configuration](http://mysticalos.com/images/DBM/dbm_nameplate_options.jpg)
 ![Plater Nameplate Configuration](http://mysticalos.com/images/DBM/plater_nameplate_options.jpg)
