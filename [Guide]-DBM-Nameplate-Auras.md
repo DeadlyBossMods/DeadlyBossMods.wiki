@@ -18,7 +18,7 @@ Nameplate icons for ability cooldowns is latest nameplate feature to be added to
 If you are a plater user it's still in same place it always was and still configured there. If you already have this setup through plater than there are no real changes for you.
 
 ### What it does:
-Certain DBM cooldown timers will also (or instead) use nameplates to display ability CDs directly on a targets. Here are two example pictures to show it in action. First on trash and another on a boss. It's strongest effectiveness is on multi target trash pulls or boss fights with adds that have their own CDs separate from the main boss.
+Certain DBM cooldown timers will also (or instead) use nameplates to display ability CDs directly on targets. Here are two example pictures to show it in action. First on trash and another on a boss. It's strongest effectiveness is on multi target trash pulls or boss fights with adds that have their own CDs separate from the main boss.
 ![Trash Cooldown Icon Example](http://mysticalos.com/images/DBM/dbm_nameplate_example2.jpg)
 ![Boss cooldown Icon example](http://mysticalos.com/images/DBM/dbm_nameplate_example1.jpg)
 
