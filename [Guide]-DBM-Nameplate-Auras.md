@@ -5,9 +5,9 @@ This is where DBM comes in. The nameplate aura feature simply adds icons over re
 
 ![DBM_Nameplate_Boss_Options](http://mysticalos.com/images/DBM/DBM_Nameplate_Boss_Options.jpg)
 
-If you don't want to use feature at all, then you can disable it completely with a single box per usual. You can find this box in Nameplate options panel or in Global Disables (an are in DBM dedicated specifically to allow you to enable/disable any feature of DBM all in one place). DBM always aims to be able to disable any feature globally without having to do it for every single encounter.
+If you don't want to use feature at all, then you can disable it completely with a single box per usual. You can find this box in Nameplate options panel (top toggle for boss aura icons) or in Global Disables (an are in DBM dedicated specifically to allow you to enable/disable any feature of DBM all in one place). DBM always aims to be able to disable any feature globally without having to do it for every single encounter.
 
-![dbm_nameplate_disable](http://mysticalos.com/images/DBM/dbm_nameplate_disable.jpg)
+![DBM Nameplate Configuration](http://mysticalos.com/images/DBM/dbm_nameplate_options.jpg)
 
 # Ability Cooldown Icons
 ### Summery
@@ -19,7 +19,7 @@ Certain DBM cooldown timers will also (or instead) use nameplates to display abi
 ![Trash Cooldown Icon Example](http://mysticalos.com/images/DBM/dbm_nameplate_example2.jpg)
 ![Boss cooldown Icon example](http://mysticalos.com/images/DBM/dbm_nameplate_example1.jpg)
 
-### How to configure it:
-Below you will see configuration for both DBM and Plater. For DBM you will refer to top image entirely. For Plater you'll refer to second image for configuring it. Note that if it's disabled in plater but enabled in DBM, it'll print a message notifying you to either enable it in Plater or disable it in DBM. This is to ensure that Plater users are notified it exists (since it defaults to off in Plater).
+### How to configure/disable it:
+Below you will see configuration for both DBM and Plater. For DBM you will refer to top image entirely. For Plater you'll refer to second image for configuring it. Note that if it's disabled in plater but enabled in DBM, it'll print a message notifying you to either enable it in Plater or disable it in DBM. This is to ensure that Plater users are notified it exists (since it defaults to off in Plater). To fully disable Nameplate Cooldown Icons, just toggle second box that image marks as toggle.
 ![DBM Nameplate Configuration](http://mysticalos.com/images/DBM/dbm_nameplate_options.jpg)
 ![Plater Nameplate Configuration](http://mysticalos.com/images/DBM/plater_nameplate_options.jpg)
