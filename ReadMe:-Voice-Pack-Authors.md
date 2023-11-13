@@ -23,7 +23,7 @@ Voice Pack TOC File:
 * Version 12: Has new media for 9.2 Sepulcher of the First Ones and several renames and deleted files ( [See here](https://github.com/DeadlyBossMods/DBM-Voicepack-Demo/commit/78054100b32956449e80505067ce7b0f67ef2e0f) ) . Alternatively, if you are upgrading voice pack from V11 you can run win or mac script from here https://gist.github.com/QartemisT/47a0b1e7b7936c4d1e61de8a3ed24546 from within the voice packs folder. Then when done just add the three new files "pone" - (phase one), "breaklos" - (break line of sight"), "movemelee" - (move to melee), "harmonic" - (harmonic), "melodic" - (melodic), and "bombyou" - (bomb on you)
 * Version 13: Has new media for 10.0 Dragonflight ("chainboss", "movetopillar")
 * Version 14: Has new media for 3.4.2 Wrath Classic ("changecolor") and Dragonflight 10.1.0 ("getupwind", "breakvine", "helpspirit")
-* Version 15: Has new media for Dragonflight 10.2.0 ("getknockedup", "frontal", "movetopool", "flameyou", "shadowyou", "seedyou")
+* Version 15: Has new media for Dungeon updates ("movetopool", "getknockedup") and Dragonflight 10.2.0 ("frontal", "flameyou", "shadowyou", "seedyou")
 
 "## X-DBM-Voice-HasCount: 1" Enables voice pack countdown injection. Voice pack supports adding it's own countdown to dbm countdown options.
 
