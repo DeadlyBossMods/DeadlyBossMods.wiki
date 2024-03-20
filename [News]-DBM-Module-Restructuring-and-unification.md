@@ -1,0 +1,22 @@
+# What's changed:
+
+* With DBM 10.2.30 and later, DBM has completed long process of making every module a hybrid mod that auto loads to conditions and needs of current client running from. As such, no custom modules exist for specific game versions any more. Every DBM mod is designed to "just work" regardless of what addons folder it's thrown into.
+
+* You can basically copy any DBM addon from classic to retail, or other way around, any flavor and it auto loads/changes to code base needed for that game version.
+
+* This also prevents user error from installing the "wrong mod" for that game version. There is no longer a wrong mod for any game version since there are no longer two versions of wrath mods, two versions of vanilla mods, etc. This always lead to user confusion more often than not. A user would search for DBM Wrath and find the retail modules for it and not the classic ones, or other way around.
+
+* This also reduces issues with mod managers going forward when the unified WoW client comes out in cataclysm and war within (where you have ONE copy of WoW that can play every game version. multiple versions/copies of same module exist in diff packages, that'd then install to the SAME place in a future client, would cause massive checksum verification issues. We're getting ahead of that.
+
+# So what does this mean in english:
+
+* Going forward, the mods you use on retail are also the mods used on classic. The only caveat is that if you download just deadly boss mods core, you don't actually have raid modules for cataclysm, wrath, tbc, or vanilla until you also download the packages for those modules.
+
+* I've decided this is still better with all the issues it solves described above and confusion that it eliminates after a brief confusion for users who one minute had DBM Core+Custom classic modules in a single package to DBM Core+Unified retail/classic modules as two separate downloads.
+
+# TL/DR. What you need to do: 
+* If you are playing retail only. Just download Deadly Boss Mods main package and DBM Dungeons
+* If you are playing Cataclysm. Download Deadly Boss mods Main package and Cataclysm raid modules and DBM Dungeons.
+* If you are playing Wrath Classic. Download Deadly Boss Mods ain package and Wrath raid modules and DBM Dungeons.
+
+Optionally, you can also add older content modules to classic as well, for example on cataclysm classic you can add wrath, TBC, or vanilla raid modules if running older content.
