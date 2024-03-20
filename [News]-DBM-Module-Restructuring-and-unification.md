@@ -6,7 +6,7 @@
 
 * This also prevents user error from installing the "wrong mod" for that game version. There is no longer a wrong mod for any game version since there are no longer two versions of wrath mods, two versions of vanilla mods, etc. This always lead to user confusion more often than not. A user would search for DBM Wrath and find the retail modules for it and not the classic ones, or other way around.
 
-* This also reduces issues with mod managers going forward when the unified WoW client comes out in cataclysm and war within (where you have ONE copy of WoW that can play every game version. multiple versions/copies of same module exist in diff packages, that'd then install to the SAME place in a future client, would cause massive checksum verification issues. We're getting ahead of that.
+* This also reduces issues with mod managers going forward when the unified WoW client comes out in cataclysm and War Within (where you have ONE copy of WoW that can play every game version. multiple versions/copies of same module exist in diff packages, that'd then install to the SAME place in a future client, would cause massive checksum verification issues. We're getting ahead of that.
 
 # So what does this mean in english:
 
