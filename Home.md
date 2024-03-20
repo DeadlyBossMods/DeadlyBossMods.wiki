@@ -1,3 +1,7 @@
+## Breaking News
+
+[[News] DBM Module Restructuring and unification](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BNews%5D-DBM-Module-Restructuring-and-unification)
+
 ## DBM Supporter Benefits Info
 
 [DBM Supporter Benefits Info](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/DBM-Supporter-Benefits-Info)
