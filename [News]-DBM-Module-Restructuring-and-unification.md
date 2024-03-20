@@ -2,7 +2,7 @@
 
 * With DBM 10.2.30 and later, DBM has completed long process of making every module a hybrid mod that auto loads to conditions and needs of current client running from. As such, no custom modules exist for specific game versions any more. Every DBM mod is designed to "just work" regardless of what addons folder it's thrown into.
 
-* You can basically copy any DBM addon from classic to retail, or other way around, any flavor and it auto loads/changes to code base needed for that game version.
+* You can basically copy any DBM addon from vanilla to dragonflight, and all game flavors auto the right code base needed for that game version.
 
 * This also prevents user error from installing the "wrong mod" for that game version. There is no longer a wrong mod for any game version since there are no longer two versions of wrath mods, two versions of vanilla mods, etc. This always lead to user confusion more often than not. A user would search for DBM Wrath and find the retail modules for it and not the classic ones, or other way around.
 
