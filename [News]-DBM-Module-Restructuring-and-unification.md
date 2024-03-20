@@ -15,8 +15,8 @@
 * I've decided this is still better with all the issues it solves described above and confusion that it eliminates after a brief confusion for users who one minute had DBM Core+Custom classic modules in a single package to DBM Core+Unified retail/classic modules as two separate downloads.
 
 # TL/DR. What you need to do: 
-* If you are playing retail only. Just download Deadly Boss Mods main package and DBM Dungeons
-* If you are playing Cataclysm. Download Deadly Boss mods Main package and Cataclysm raid modules and DBM Dungeons.
-* If you are playing Wrath Classic. Download Deadly Boss Mods ain package and Wrath raid modules and DBM Dungeons.
+* If you are playing retail only. Just download Deadly Boss Mods main package and DBM Dungeons (Dungeon mods recommended for retail)
+* If you are playing Cataclysm. Download Deadly Boss Mods main package and Cataclysm raid modules and DBM Dungeons (if you also want dungeon mod).
+* If you are playing Wrath Classic. Download Deadly Boss Mods ain package and Wrath raid modules and DBM Dungeons (if you also want dungeon mod).
 
 Optionally, you can also add older content modules to classic as well, for example on cataclysm classic you can add wrath, TBC, or vanilla raid modules if running older content.
