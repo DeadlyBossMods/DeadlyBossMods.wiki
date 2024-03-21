@@ -1,4 +1,4 @@
-# Jump To Fix:
+# Jump To TLDR/Fix:
 https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BNews%5D-DBM-Module-Restructuring-and-unification#tldr-what-you-need-to-do
 
 # What's changed:
