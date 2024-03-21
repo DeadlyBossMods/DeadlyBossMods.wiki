@@ -1,3 +1,6 @@
+# Jump To Fix:
+https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BNews%5D-DBM-Module-Restructuring-and-unification#tldr-what-you-need-to-do
+
 # What's changed:
 
 * With DBM 10.2.30 and later, DBM has completed long process of making every module a hybrid mod that auto loads to conditions and needs of current client running from. As such, no custom modules exist for specific game versions any more. Every DBM mod is designed to "just work" regardless of what addons folder it's thrown into.
