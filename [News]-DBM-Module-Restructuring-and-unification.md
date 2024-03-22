@@ -15,7 +15,7 @@ https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BNews%5D-DBM-Module-Rest
 
 * Going forward, the mods you use on retail are also the mods used on classic. The only caveat is that if you download just deadly boss mods core, you don't actually have raid modules for cataclysm, wrath, tbc, or vanilla until you also download the packages for those modules.
 
-* I've decided this is still better with all the issues it solves described above and confusion that it eliminates after a brief confusion for users who one minute had DBM Core+Custom classic modules in a single package to DBM Core+Unified retail/classic modules as two separate downloads.
+* I've decided this is still better with all the current and future issues it solves (described above), despite a brief confusion for users in the present (who one minute had DBM Core+Custom classic modules in a single package to DBM Core+Unified retail/classic modules as two separate downloads).
 
 # TL/DR. What you need to do: 
 * If you are playing retail only. Just download Deadly Boss Mods main package and DBM Dungeons (Dungeon mods recommended for retail)
