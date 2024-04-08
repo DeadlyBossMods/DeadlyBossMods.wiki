@@ -24,7 +24,7 @@ Voice Pack TOC File:
 * Version 13: Has new media for 10.0 Dragonflight ("chainboss", "movetopillar")
 * Version 14: Has new media for 3.4.2 Wrath Classic ("changecolor") and Dragonflight 10.1.0 ("getupwind", "breakvine", "helpspirit")
 * Version 15: Has new media for Dungeon updates ("movetopool", "getknockedup") and Dragonflight 10.2.0 ("frontal", "flameyou", "shadowyou", "seedyou")
-* Version 16: Has new media for Ruby Sanctum ("dpsstop.", "dpshard", "dpsmore", "dpsslow")
+* Version 16: Has new media for Ruby Sanctum and Sunken temple (Season of Discovery) ("dpsstop.", "dpshard", "dpsmore", "dpsslow")
 
 "## X-DBM-Voice-HasCount: 1" Enables voice pack countdown injection. Voice pack supports adding it's own countdown to dbm countdown options.
 
