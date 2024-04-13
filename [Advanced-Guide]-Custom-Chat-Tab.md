@@ -7,3 +7,5 @@ You run this to find tab number for tab you want.
 Then run this to set your chat tab to one you want, replacing X with number of tab you desire
 
 `/run DBM.Options.ChatFrame = "ChatFrameX"`
+
+# OLD Guide. There is now an option in config that lets you do this much easier via clicking a button then clicking which chat frame you want. Screenshots soon™
