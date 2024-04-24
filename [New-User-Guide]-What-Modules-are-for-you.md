@@ -7,7 +7,7 @@ This core of any setup. Everything relies on the main download. The main downloa
 I highly recommend any DBM install uses a voice pack. ALL DBM modules are highly optimized for voice pack usage and it helps make all fight warnings become immediately more meaningful. Encounters have so many abilities now that if there are 15 diff spells on a fight the same sounds over and over again can be drowned out and mix together. A voice pack makes there be clear spoken unique warnings for most spells. VEM is built in as a default option but there are MANY to choose from to customize your experience. To learn more about voice packs you can head over to https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-&-Voicepacks
 
 ## [DBM-Dungeons](https://www.curseforge.com/wow/addons/deadly-boss-mods-dbm-dungeons)
-You need this module for if you plan to be running any dungeons, especially current content or scaled up dungeons like timewalking or M+
+You need this module if you plan to be running any dungeons, especially current content or scaled up dungeons like timewalking or M+. This module works with retail and all versions of classic.
 
 ## [DBM-Challenges](https://www.curseforge.com/wow/addons/dbm-challenges)
 This is module that contains challenge scenarios such as proving grounds, mage tower, and horrific visions. This mod is recommended for current wow because of how core visions are to 8.3 content. I debated for a good while about whether those mods should have been in base DBM because of that, but it just didn't make sense to put them there when they made more sense to be combined with this mod which already existed for proving grounds and mage tower challenges. It's the kind of content DBM-Challenges was made for. These are for retail only.
