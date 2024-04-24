@@ -1,13 +1,13 @@
 # I'm new to DBM, what modules do I want?
 
 ## [Deadly Boss Mods](https://www.curseforge.com/wow/addons/deadly-boss-mods) (aka DBM-Core)
-This core of any setup. Everything relies on the main download. The main download will also always come with current content dungeons, raids, and world events. Make sure you install version for correct game version. 10.x.x for retail and 3.4.x for classic wrath.
+This core of any setup. Everything relies on the main download. The main download will also always come with current retail content raids, and world events..
 
 ## Choose a Voice Pack (VEM is built in/included)
 I highly recommend any DBM install uses a voice pack. ALL DBM modules are highly optimized for voice pack usage and it helps make all fight warnings become immediately more meaningful. Encounters have so many abilities now that if there are 15 diff spells on a fight the same sounds over and over again can be drowned out and mix together. A voice pack makes there be clear spoken unique warnings for most spells. VEM is built in as a default option but there are MANY to choose from to customize your experience. To learn more about voice packs you can head over to https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-&-Voicepacks
 
 ## [DBM-Dungeons](https://www.curseforge.com/wow/addons/deadly-boss-mods-dbm-dungeons)
-You need this module for retail if you plan to be running any dungeons, especially current content or scaled up dungeons. DBM Core for Classic includes it's dungeon support built in since it has far less of them.
+You need this module for if you plan to be running any dungeons, especially current content or scaled up dungeons like timewalking or M+
 
 ## [DBM-Challenges](https://www.curseforge.com/wow/addons/dbm-challenges)
 This is module that contains challenge scenarios such as proving grounds, mage tower, and horrific visions. This mod is recommended for current wow because of how core visions are to 8.3 content. I debated for a good while about whether those mods should have been in base DBM because of that, but it just didn't make sense to put them there when they made more sense to be combined with this mod which already existed for proving grounds and mage tower challenges. It's the kind of content DBM-Challenges was made for. These are for retail only.
@@ -16,7 +16,7 @@ This is module that contains challenge scenarios such as proving grounds, mage t
 Useful if you do a lot of PVPing. Supports retail and classic.
 
 ## [DBM-BC & Vanilla](https://www.curseforge.com/wow/addons/dbm-bc)/[DBM-WoTLK](https://www.curseforge.com/wow/addons/deadly-boss-mods-wotlk)/[DBM-Cataclysm](https://www.curseforge.com/wow/addons/deadly-boss-mods-cataclysm-mods)
-You want these if you plan on doing timewalking raids for Black Temple, Ulduar, or Firelands. These raids are not as pushover as typical LFR and mods can be quite helpful. These are for retail only.
+You want these if you plan on doing timewalking raids for Black Temple, Ulduar, or Firelands. These raids are not as pushover as typical LFR and mods can be quite helpful. You also want these modules if playing Classic Vanilla or Classic Cataclysm or Classic Wrath
 
 # These are media packs that extend available countdown or event sounds
 ### [DBM-Sound Event Pack](https://www.curseforge.com/wow/addons/deadly-boss-mods-dbm-event-sound-pack)
