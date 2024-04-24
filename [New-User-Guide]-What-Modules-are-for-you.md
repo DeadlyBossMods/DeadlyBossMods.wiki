@@ -1,7 +1,7 @@
 # I'm new to DBM, what modules do I want?
 
 ## [Deadly Boss Mods](https://www.curseforge.com/wow/addons/deadly-boss-mods) (aka DBM-Core)
-This core of any setup. Everything relies on the main download. The main download will also always come with current retail content raids, and world events..
+This core of any setup. Everything relies on the main download. The main download will also always come with current retail raid and world event content.
 
 ## Choose a Voice Pack (VEM is built in/included)
 I highly recommend any DBM install uses a voice pack. ALL DBM modules are highly optimized for voice pack usage and it helps make all fight warnings become immediately more meaningful. Encounters have so many abilities now that if there are 15 diff spells on a fight the same sounds over and over again can be drowned out and mix together. A voice pack makes there be clear spoken unique warnings for most spells. VEM is built in as a default option but there are MANY to choose from to customize your experience. To learn more about voice packs you can head over to https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-DBM-&-Voicepacks
