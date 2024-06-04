@@ -25,7 +25,7 @@ Voice Pack TOC File:
 * Version 14: Has new media for 3.4.2 Wrath Classic ("changecolor", "movetoboss", "movetomob") and Dragonflight 10.1.0 ("getupwind", "breakvine", "helpspirit")
 * Version 15: Has new media for Dungeon updates ("movetopool", "getknockedup") and Dragonflight 10.2.0 ("frontal", "flameyou", "shadowyou", "seedyou", "incomingdebuff")
 * Version 16: Has new media for Ruby Sanctum and Sunken Temple (Season of Discovery) ("dpsstop.", "dpshard", "dpsmore", "dpsslow")
-* Version 17: Has new media for Mist of Pandaria: Remix and 11.x content (dungeons and first raid). ("movetostatue", "redyou", "blueyou", "purpleyou", "orangeyou", "yellowyou", "movetoweb", "movetoegg", "debuffyou")
+* Version 17: Has new media for Mist of Pandaria: Remix and 11.x content (dungeons and first raid). ("movetostatue", "redyou", "blueyou", "purpleyou", "orangeyou", "yellowyou", "movetoweb", "movetoegg", "debuffyou", "paranoiayou", "rageyou")
 
 "## X-DBM-Voice-HasCount: 1" Enables voice pack countdown injection. Voice pack supports adding it's own countdown to dbm countdown options.
 
