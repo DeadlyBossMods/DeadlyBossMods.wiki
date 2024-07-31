@@ -90,7 +90,10 @@ https://www.paypal.com/cgi-bin/webscr?return=https://wow.curseforge.com/projects
 https://github.com/sponsors/MysticalOS
 
 # **Support through Youtube**
+### Subscribe to youtube channel
 https://www.youtube.com/@mysticalos?sub_confirmation=1
+### Youtube Membership
+https://www.youtube.com/@mysticalos/membership
 
 # **Support through twitter/X**
 https://twitter.com/deadlybossmods/superfollows
