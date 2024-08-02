@@ -38,6 +38,4 @@
 
 [[Guide] Color bars by type](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BGuide%5D-Color-bars-by-type)
 
-[[Advanced Guide] Custom Chat Tab](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BAdvanced-Guide%5D-Custom-Chat-Tab)
-
 [[Advanced Guide] User Added Sounds](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BAdvanced-Guide%5D-User-Added-Sounds)
