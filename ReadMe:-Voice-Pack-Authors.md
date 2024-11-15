@@ -51,7 +51,7 @@ Example TOC File:
 ## X-DBM-Voice: 1
 ## X-DBM-Voice-Name: VEM English Female
 ## X-DBM-Voice-ShortName: VEM
-## X-DBM-Voice-Version: 16
+## X-DBM-Voice-Version: 17
 ## X-DBM-Voice-HasCount: 1
 ```
 
