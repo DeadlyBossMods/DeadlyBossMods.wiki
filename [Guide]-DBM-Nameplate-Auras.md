@@ -24,6 +24,7 @@ Certain DBM cooldown timers will also (or instead) use nameplates to display abi
 
 ### How to configure/disable it:
 Below you will see configuration for both DBM and Plater. For DBM you will refer to top image entirely. For Plater you'll refer to second image for configuring it. Note that if it's disabled in plater but enabled in DBM, it'll print a message notifying you to either enable it in Plater or disable it in DBM. This is to ensure that Plater users are notified it exists (since it defaults to off in Plater). To fully disable Nameplate Cooldown Icons, just toggle second box that image marks as toggle.
+
 Non Plater config
 ![DBM Nameplate Configuration](http://mysticalos.com/images/DBM/dbm_nameplate_options2.jpg)
 Plater Config
