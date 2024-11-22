@@ -27,7 +27,6 @@ Below you will see configuration for both DBM and Plater. For DBM you will refer
 Non Plater config
 ![DBM Nameplate Configuration](http://mysticalos.com/images/DBM/dbm_nameplate_options2.jpg)
 Plater Config
-![DBM to Plater Nameplate Configuration](http://mysticalos.com/images/DBM/plater_nameplate_options3.jpg)
 ![Plater Nameplate Configuration](http://mysticalos.com/images/DBM/plater_nameplate_options2.jpg)
 
 ### Full Video of Nameplate Cooldowns:
