@@ -35,11 +35,8 @@ You can also find a full list of all media files at https://github.com/DeadlyBos
 Example TOC File:
 
 ```
-## Interface: 100700
-## Interface-Classic: 11505
-## Interface-BCC: 20504
-## Interface-Wrath: 30403
-## Interface-Cata: 40401
+## Interface: 110007, 110100, 40401, 11505
+## Category: DBM
 ## Title:|cffffe00a<|r|cffff7d0aDBM Media|r|cffffe00a>|r |cff308530Voicepack VEM|r
 ## Title-ruRU:|cffffe00a<|r|cffff7d0aDBM Медиа|r|cffffe00a>|r |cff308530Голосовой пакет VEM|r
 ## Title-koKR:|cffffe00a<|r|cffff7d0aDBM Media|r|cffffe00a>|r |cff308530음성팩 VEM|r
