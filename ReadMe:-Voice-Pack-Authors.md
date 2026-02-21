@@ -36,7 +36,7 @@ You can also find a full list of all media files at https://github.com/DeadlyBos
 Example TOC File:
 
 ```
-## Interface: 120001, 50503, 30405, 38000, 20505, 150
+## Interface: 120001, 50503, 30405, 38000, 20505, 11508
 ## Category: DBM
 ## Title:|cffffe00a<|r|cffff7d0aDBM Media|r|cffffe00a>|r |cff308530Voicepack VEM|r
 ## Title-ruRU:|cffffe00a<|r|cffff7d0aDBM Медиа|r|cffffe00a>|r |cff308530Голосовой пакет VEM|r
