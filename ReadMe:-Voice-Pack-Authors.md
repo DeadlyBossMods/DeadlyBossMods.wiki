@@ -27,7 +27,7 @@ Voice Pack TOC File:
 * Version 16: Has new media for Ruby Sanctum and Sunken Temple (Season of Discovery) ("dpsstop.", "dpshard", "dpsmore", "dpsslow")
 * Version 17: Has new media for Mist of Pandaria: Remix and 11.x content (dungeons and first raid). ("movetostatue", "redyou", "blueyou", "purpleyou", "orangeyou", "yellowyou", "movetoweb", "movetoegg", "debuffyou", "paranoiayou", "rageyou", "findclearvent", "movetoflamethrower", "soakbeam", "runovermobs", "movetotendrils", "rollincoming", "enteringcombat", "leavingcombat")
 * Version 18: Has new media for Retail 11.1 content. ("chargethroughbomb", "screwup", "sparktowater")
-* Version 19: Has new media for retail 12.0 content. ("movetobeam", "movetoarrow", "frontalyou", "stunyou", "trapsincoming")
+* Version 19: Has new media for retail 12.0 content. ("movetobeam", "movetoarrow", "frontalyou", "stunyou", "trapsincoming", "behindice")
 
 You can also find a full list of all media files at https://github.com/DeadlyBossMods/DeadlyBossMods/blob/master/DBM-Core/VoicePackSounds.lua
 
