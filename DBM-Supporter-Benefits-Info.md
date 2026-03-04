@@ -85,16 +85,13 @@ Also, don't forget to join the discord, as most of the support options below inc
 * Github, Paypal, and X do not have discord integration support, but are still offered because they may be more convenient options
 
 # **Support on Patreon:**
-https://www.patreon.com/deadlybossmods (click "become a patron)
+https://www.patreon.com/deadlybossmods
 
 # **Support on Twitch:**
-https://www.twitch.tv/mysticalos/ (click subscribe at top)
+https://www.twitch.tv/mysticalos/
 
 # **Support through Youtube**
-### Subscribe to youtube channel
 https://www.youtube.com/@mysticalos?sub_confirmation=1
-### Youtube Membership
-https://www.youtube.com/@mysticalos/membership
 
 # **Support directly through Discord:**
 https://discord.gg/deadlybossmods (once there look for option to subscribe)
