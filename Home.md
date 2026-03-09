@@ -12,10 +12,6 @@
 
 [[Info] HudMap & DBM](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BInfo%5D-HudMap-&-DBM)
 
-[Weak Aura option Key Migration](https://github.com/DeadlyBossMods/DBM-Retail/wiki/DBM-Option-Key-Migration-List-for-Addon-WA-Devs)
-
-[[Developer] Notice of old addon comm deprecation](https://github.com/DeadlyBossMods/DBM-Retail/wiki/%5BDeveloper%5D-Notice-of-old-addon-comm-deprecation)
-
 ## Usage Docs for Users:
 
 [[New User Guide] What Modules are for you?](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BNew-User-Guide%5D-What-Modules-are-for-you)
