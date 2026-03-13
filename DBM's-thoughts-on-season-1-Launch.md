@@ -3,7 +3,7 @@
 2. Inability to toggle bars/alerts when using official api
 
 ### As it stands now:
-1. ENCOUNTER_WARNING: Users are already asking why important abilities have no text alerts at all. I'm having to explain that when using official api, design has all the authority on what's flagged and what isn't. My understanding is design wants to avoid spam I understand sentiment. But as someone who's been one providing that functionality to players for nearly 2 decades, you tackle this with player agency.
+1. ENCOUNTER_WARNING: Users are already asking why important abilities have no text alerts at all. I'm having to explain that when using official api, design has all the authority on what's flagged and what isn't. My understanding is design wants to avoid spam, I understand sentiment. But as someone who's been one providing that functionality to players for nearly 2 decades, you tackle this with player agency.
    - Provide option to show or hide and then make it easy for players to do so with as few clicks as possible (such as choosing defaults based on tank or damage or healing role by default in one click). Every ability important enough to have a timer, is important enough to have text and should be flagged.
 2. TIMELINE: Timers have literal opposite problem as texts. Every ability under sun has a timer (and it should). But again, players don't have agency to toggle them. While users lack ability to opt into options for any ability text, they also lack ability to opt out of options on timer side of things
    - This is tackled exactly same way as #1. 
