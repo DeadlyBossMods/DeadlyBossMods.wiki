@@ -8,7 +8,7 @@
 2. TIMELINE: Timers have literal opposite problem as texts. Every ability under sun has a timer (and it should). But again, players don't have agency to toggle them. While users lack ability to opt into options for any ability text, they also lack ability to opt out of options on timer side of things
    - This is tackled exactly same way as #1. 
 
-Elephants in room:
+### Elephants in room:
 * All these problems go away by just ignoring blizzard api and hardcoding timers and text alerts. It just requires solving for x. x being ability id/name. Basically an annoying amount of algebra by taking timer duration, severity, fight duration, and analyzed cast orders. Any non secret variable to solve for what ability the timeline event is for. Trying to combat it by secreting even more is an impossible engineering solution since there are many creative solutions to every counter that have already been considered such as scheduling, if timer duration becomes secret.
 * The end result is that boss mods can simply ignore api and hard code timers and texts to solve all of above issues. Users can once again toggle any alert they want on or off, and any timer they want on and off. This will be the path everyone goes for because player agency is always king.
 
