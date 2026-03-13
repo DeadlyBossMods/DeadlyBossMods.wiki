@@ -1,4 +1,4 @@
-My biggest concern with how things are shaping up now come down to two core issues:
+### My biggest concern with how things are shaping up now come down to two core issues:
 1. Encounter devs choosing which abilities are important for the player and being extremely inconsistent about it. Encounter devs decide what warnings are shown and what emphasize they are shown at, often choosing to show as little as possible.
 2. Inability to toggle bars/alerts when using official api
 
@@ -9,8 +9,8 @@ As it stands now:
    - This is tackled exactly same way as #1. 
 
 Elephants in room:
-All these problems go away by just ignoring blizzard api and hardcoding timers and text alerts. It just requires solving for x. x being ability id/name. Basically an annoying amount of algebra by taking timer duration, severity, fight duration, and analyzed cast orders. Any non secret variable to solve for what ability the timeline event is for. Trying to combat it by secreting even more is an impossible engineering solution since there are many creative solutions to every counter that have already been considered such as scheduling, if timer duration becomes secret.
-The end result is that boss mods can simply ignore api and hard code timers and texts to solve all of above issues. Users can once again toggle any alert they want on or off, and any timer they want on and off. This will be the path everyone goes for because player agency is always king.
+* All these problems go away by just ignoring blizzard api and hardcoding timers and text alerts. It just requires solving for x. x being ability id/name. Basically an annoying amount of algebra by taking timer duration, severity, fight duration, and analyzed cast orders. Any non secret variable to solve for what ability the timeline event is for. Trying to combat it by secreting even more is an impossible engineering solution since there are many creative solutions to every counter that have already been considered such as scheduling, if timer duration becomes secret.
+* The end result is that boss mods can simply ignore api and hard code timers and texts to solve all of above issues. Users can once again toggle any alert they want on or off, and any timer they want on and off. This will be the path everyone goes for because player agency is always king.
 
 Hardcoded mods provide:
 1. Restore player agency to toggle on/off anything they want or don't want to see
