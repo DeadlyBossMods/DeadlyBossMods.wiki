@@ -29,7 +29,7 @@
    - Once that's achieved, spellid/name can be re-secreted (or left as is if season 1 results are satisfactory). Would it make hardcodes go away for those desperate to rename abilities. no. But it will ensure those without access to most skilled analysts and coders don't feel time gated for feature parity. It will also avoid burnout from addon developers as a whole who feel like they're being forced to do more work for same results, just for the sake of it.
    - It is worth revisiting stance on spell renaming though. If an official api was added for that as well, hardcoded mods will be all but eliminated and cat and mouse arms war can effectively end. However, solving the bigger gaps solves majority of it.
 
-### Expectations:
+### What players should expect:
 * Addons will likely initially use Blizzard api at start of race/tier until data collection verifies timers. Rarely do PTR values make it to live without changes. Verification and implimentation will vary based on encounter difficulty and availability of logs. Normal/Heroic will likely come first. Mythic will likely be the one most gated during RWF. LFR it depends on how different it is from normal. If it's radically different authors might not bother. If it's same or at least relative enough to normal then those harcodes should come quick.
 * This means initially even if UI shows checkboxes for turning options on or off, those toggles may not actually take effect right away and you might not have control over what warnings or timers do or don't show.
 * Set sounds of course will work out of box since those rely on a diff api that only registers sound if it's set so unsetting option also unsets sound.
