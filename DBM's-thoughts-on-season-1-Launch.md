@@ -14,7 +14,7 @@
 
 ### Hardcoded mods provide:
 * Restore player agency to toggle on/off anything they want or don't want to see
-* improve accessibility. Even though sound registration apis are nearly perfect (player agency, any ability that's featured on timeline). This doesn't help players who can't hear alerts. They rely on text.
+* improve accessibility. Even though sound registration apis are nearly perfect (player agency over what does or doesn't have sounds, most abilities supported via timeline). This doesn't help players who can't hear alerts. They rely on text.
 * Restore ability for spell renaming. I know design and ion have a hard stance against this, but the fact it's still possible means it will still be done.
 * Will be limited to those who have best analysts and coders on hand initially. in other words, hardcoded mods that are superior to api driven mods, will be in house to RWF first and foremost and provide competitive advantages against each other and players not in race. This actually still puts a gap between those who have and those who have not, leaving things exactly as they were prior to midnight. This gap eventually closes when private hardcoded modules become public, just as in the past before, after race ends. However, this will be a 3 week race with a huge spotlight on it to see if blizzards "addongeddon" was worth it. Players are going to notice and feel this.
 
