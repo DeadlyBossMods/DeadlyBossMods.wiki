@@ -1,6 +1,6 @@
 ## Breaking News
 
-[[News] DBM Module Restructuring and unification](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BNews%5D-DBM-Module-Restructuring-and-unification)
+[[News] DBM's thoughts on season 1 Launch](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/DBM's-thoughts-on-season-1-Launch)
 
 ## DBM Supporter Benefits Info
 
