@@ -16,7 +16,7 @@
 * Restore player agency to toggle on/off anything they want or don't want to see
 * improve accessibility. Even though sound registration apis are nearly perfect (player agency over what does or doesn't have sounds, most abilities supported via timeline). This doesn't help players who can't hear alerts. They rely on text.
 * Restore ability for spell renaming. I know design and ion have a hard stance against this, but the fact it's still possible means it will still be done.
-* Will be limited to those who have best analysts and coders on hand initially. in other words, hardcoded mods that are superior to api driven mods will be limited in house to RWF first and foremost and provide competitive advantages against each other and players not in race. This actually still puts a gap between those who have and those who have not, leaving things exactly as they were prior to midnight and exposing that Blizzard has not achieved their goals yet. This gap eventually closes when private hardcoded modules become public, just as in the past before, after race ends.
+* Will be limited to those who have best analysts and coders on hand initially. in other words, hardcoded mods that are superior to api driven mods will be limited in house to RWF first and foremost and provide competitive advantages against each other and players not in race. This actually still puts a gap between those who have and those who have not, leaving things exactly as they were prior to midnight and exposing that Blizzard has not achieved their goals yet. This gap eventually closes when private hardcoded modules become public, just as in the past before, after race ends. However, it will be well perceived and felt by all.
 
 ### Proposition:
  - **Short term**:
