@@ -1,3 +1,12 @@
+## Table of Contents
+- [Changes in Midnight](#changes-in-midnight)
+- [Limitations on In-Game Recording Tools](#limitations-on-in-game-recording-tools)
+- [How You Can Help Collect and Contribute Logs to DBM](#how-you-can-help-collect-and-contribute-logs-to-dbm)
+- [TL/DR Instructions](#tldr-instructions)
+- [Screenshots of good log captures](#screenshots-of-good-log-captures)
+
+---
+
 ### Changes in midnight:
 * The biggest change in midnight is that out of game logging tools such as transcriptor and even warcraftlogs have severely reduced usefulness in midnight thanks to the usage of secrets api and removal of in game combatlog access for addons. This means we can't just look at warcraft logs and see "when spell id 12345 is cast using SPELL_CAST_START, it's ability x and ability x has a 40 second cooldown so start a 40 second bar whenever we see SPELL_CAST_START 12345 in game" like we used to in the past.
 * Now, when a spell is cast in game we see a blizzard event telling us to start a bar using a secret spellid with a secret spellname and secret icon using a non secret duration. Now we have to solve for x, x being what spell it is using a combination of factors like the non secret duration, how long fight has been active, what the previous resolved cast was, time since last cast, etc. Basically a bunch of computational stuff to take every non secret until we've pieced enough information together to de-secret the spellid/name.
