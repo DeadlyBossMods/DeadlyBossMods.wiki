@@ -4,7 +4,7 @@
 * So, since transcriptor can't record secrets in any meaningful way and warcraftlogs doesn't record the non combat log pieces, addon developers (DBM included) developed in game tools that ARE able to record secrets.
 
 ### Limitations on in game recording tools:
-The biggest limiter on in game recording tool is what is allowed and not allowed with secrets. You are allowed to show secrets and that's it. You cannot read them, you cannot export them, you cannot copy and paste them. Basically there is no way to extract them from a visible frame. This makes it a bit more of a PITA to actually collect logs in a traditional way. That said, it's still possible with a little extra work and many addon authors, including DBM have developed solutions to do just that.
+* The biggest limiter on in game recording tool is what is allowed and not allowed with secrets. You are allowed to show secrets and that's it. You cannot read them, you cannot export them, you cannot copy and paste them. Basically there is no way to extract them from a visible frame. This makes it a bit more of a PITA to actually collect logs in a traditional way. That said, it's still possible with a little extra work and many addon authors, including DBM have developed solutions to do just that.
 
 ### How you can help collect and contribute logs to DBM:
 * By default, dbm's debug tools are not enabled by default since that wouldn't be practical. While they are not resource heavy by any means (like literally you won't notice a difference at all), we still don't want the mod shipping in debug mode by default.
