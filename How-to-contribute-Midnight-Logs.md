@@ -1,5 +1,3 @@
-## How to contribute Midnight Logs
-
 ## Table of Contents
 - [Changes in Midnight](#changes-in-midnight)
 - [Limitations on In-Game Recording Tools](#limitations-on-in-game-recording-tools)
