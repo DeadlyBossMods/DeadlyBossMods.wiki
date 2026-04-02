@@ -52,4 +52,5 @@ I feel DBM's solution is more robust long term, especially if blizz breaks abili
 
 That said, DBM is still quickly adding hardcodes and as of this post already has full support on LFR, normal, and heroic in voidspire and dreamrift with march in coming days. M+ work is also underway now and will progress quickly as well.
 
-Mythic hardcodes is going slower and that's mainly because the kind of logging that produces best hardcodes requires using a special logging tool built into DBM. However, DBM is working on educating others on how to better use that tool to speed this up going forward. In fact, you can learn more about it and how you can help contribute using it down below.
+Mythic hardcodes is going slower and that's mainly because the kind of logging that produces best hardcodes requires using a special logging tool built into DBM. However, DBM is working on educating others on how to better use that tool to speed this up going forward. In fact, you can learn more about it and how you can help contribute using link down below.
+https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/How-to-contribute-Midnight-Logs
