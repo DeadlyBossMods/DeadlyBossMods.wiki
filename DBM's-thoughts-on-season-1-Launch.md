@@ -45,12 +45,14 @@
 - Sound settings should work out of the box, since those rely on a different API that only registers sound when enabled; disabling an option also disables that sound.
 - Any time a fight is hotfixed and timers or ability orders change, hardcodes can break until updated. DBM (and likely other addons) will probably implement validation so that if unexpected values are detected, hardcode behavior is ignored and fallback to Blizzard API is used to keep mods functional until hardcodes are restored.
 
-### Difference between DBM and Bigwigs
-DBM is actually initially behind Bigwigs in regard to support spell renaming/hardcodes since DBM focused on having better support for blizzards official api first. However, the advantage to DBM's approach is this means when a hardcode is NOT available, or for any reason blizzard hotfixes or changes a timer and breaks a hardcode. BW can be left in a less functional state while DBM still retains most features with its fallback feature. We still have bar colors, audio countdowns, and custom audio on all casts without a hardcode while BW hedged all its bets on hardcodes (meaning BW actually relies on them to even support bar colors, custom audio alerts, and bar countdowns).
+### Difference between DBM and Bigwigs Approaches
+DBM is usually initially behind Bigwigs in regard to support spell renaming/hardcodes on bosses since DBM focuses on having better support for blizzards official api first with a hardcodes second approach.
 
-I feel DBM's solution is more robust long term, especially if blizz breaks ability to hardcode in future.
+The advantage to DBM's approach is this means when a hardcode is NOT available, or for any reason blizzard hotfixes or changes a timer and breaks a hardcode. DBM always retains most features with its fallback feature. We still have bar colors, audio countdowns, and custom audio on all casts without a hardcode while BW hedges its bets on hardcodes (meaning BW actually relies on them to even support bar colors, custom audio alerts, and bar countdowns). Basically, each DBM module is two in one approach that follows a hardcode --> fallback method.
 
-That said, DBM is still quickly adding hardcodes and as of this post already has full support on LFR, normal, and heroic in voidspire and dreamrift with march in coming days. M+ work is also underway now and will progress quickly as well.
+I feel DBM's solution is more robust long term, especially if blizz tightens against our ability to hardcode in future.
+
+That said, DBM still quickly adds hardcodes and as of this post already has full support on LFR, normal, and heroic in voidspire and dreamrift with march in coming days. M+ work is also underway now and will progress quickly as well.
 
 Mythic hardcodes is going slower and that's mainly because the kind of logging that produces best hardcodes requires using a special logging tool built into DBM. However, DBM is working on educating others on how to better use that tool to speed this up going forward. In fact, you can learn more about it and how you can help contribute using link down below.
 https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/How-to-contribute-Midnight-Logs
