@@ -1,12 +1,14 @@
 ## My Biggest Concerns With How Things Are Shaping Up
 
-### Chapter Jumps
+## Table of Contents
 - [Core Issues](#core-issues)
 - [As It Stands Now](#as-it-stands-now)
 - [Elephant in the Room](#elephant-in-the-room)
 - [What Hardcoded Mods Provide](#what-hardcoded-mods-provide)
 - [Proposition](#proposition)
 - [What Players Should Expect](#what-players-should-expect)
+
+---
 
 ### Core Issues
 1. Encounter devs are choosing which abilities are important for players, and they’re being extremely inconsistent about it. They decide what warnings are shown and how much emphasis those warnings get, often choosing to show as little as possible.
