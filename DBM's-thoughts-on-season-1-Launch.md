@@ -1,5 +1,3 @@
-## My Biggest Concerns With How Things Are Shaping Up
-
 ## Table of Contents
 - [Core Issues](#core-issues)
 - [As It Stands Now](#as-it-stands-now)
