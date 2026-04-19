@@ -45,6 +45,8 @@
 - Sound settings should work out of the box, since those rely on a different API that only registers sound when enabled; disabling an option also disables that sound.
 - Any time a fight is hotfixed and timers or ability orders change, hardcodes can break until updated. DBM (and likely other addons) will probably implement validation so that if unexpected values are detected, hardcode behavior is ignored and fallback to Blizzard API is used to keep mods functional until hardcodes are restored.
 
-### How to Help
+### Hardcode progress & How to Help
 * DBM is still often adding or updating hardcodes and as of this post already has full support on LFR, normal, and heroic in voidspire, dreamrift, and march. M+ work is also completed.
-* Mythic hardcodes is going slower and while most bosses are supported, Crown, Beloran, and Lura are still missing. This is mainly because the kind of logging that produces best hardcodes requires using a special logging tool built into DBM. However, DBM is working on educating others on how to better use that tool to speed this up going forward. In fact, you can learn more about it and how you can help contribute using link here: https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/How-to-contribute-Midnight-Logs
+* Mythic hardcodes is going slower and while most bosses are supported, Crown, Beloran, and Lura are still missing. This is mainly because the kind of logging that produces best hardcodes requires using a special logging tool built into DBM.
+* Note, however, that any fight that doesn't have a complete hardcode still has a fully functional module with customized sounds, audio countdowns, and all bars supporting custom colors by spell. They just won't have spell renames, screen flash, or text alerts and will lack actual ability to toggle abilities on and off.
+* However, DBM is working on educating others on how to better use that tool to speed this up going forward. In fact, you can learn more about it and how you can help contribute using link here: https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/How-to-contribute-Midnight-Logs
