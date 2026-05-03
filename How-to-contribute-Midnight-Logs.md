@@ -2,7 +2,7 @@
 - [Changes in Midnight](#changes-in-midnight)
 - [Limitations on In-Game Recording Tools](#limitations-on-in-game-recording-tools)
 - [How You Can Help Collect and Contribute Logs to DBM](#how-you-can-help-collect-and-contribute-logs-to-dbm)
-- [TL/DR Instructions](#tl/dr-instructions)
+- [TL/DR Instructions](#tldr-instructions)
 - [Screenshots of good log captures](#screenshots-of-good-log-captures)
 
 ---
@@ -24,7 +24,7 @@
 * Now for the more annoying part. Most encounters, especially raid, will not fit entire log into a single screen shot. If ENCOUNTER_END isn't visible in same screenshot as ENCOUNTER_START, you have to hit the page down button on right side of log (one denoted by "vv") then capture the next set of events. You keep going until you've captured the ENCOUNTER_END events. This is, admittedly, very annoying because some longer fights like crown can take up to 12 full screenshots for a single pull.
 * After all screenshots for a selected pull are captured, simply toss em in a folder and zip em up then come by discord and say you have a log to share. Feel free to @mysticalos to get attention faster for this and you'll likely receive a discord DM so you can share the zip file (file posting in public channels on DBM server itself is disabled for user safety). You can also just open a ticket on github and attach zip there explaining you're contributing a log.
 
-### TL/DR Instructions:
+### TLDR Instructions:
 1. Enable debug mode (if not already enabled) with **`/dbm debug`**
 1. Pull up **`/dbm dlog`** after any fight and screenshot everything from ENCOUNTER_START to ENCOUNTER_END. Use the page down button (labeled with "vv") after lining up first screen shot with ENCOUNTER_START at first line to ensure each additional page is lined up and not missing or duplicating any events.
 1. Toss all images for that pull into a folder, zip it up and either come by discord or open a ticket here on github saying you are contributing dlog for <x> boss.
