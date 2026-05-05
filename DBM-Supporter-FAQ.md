@@ -18,9 +18,7 @@ Of course, you're welcome to come hang out or get support on discord without bei
 
 <details>
 
-<summary>Tips for collapsed sections</summary>
-
-### Test Section
+<summary>### Tips for collapsed sections</summary>
 
 You can add text within a collapsed section.
 
