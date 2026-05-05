@@ -92,6 +92,7 @@ Of course, you're welcome to come hang out or get support on discord without bei
 * __As a creator, I'm biased to say Patreon has far lower "man in the middle" fees than other options. If you can use Patreon, this is ideal way to give support. If you're already a Patreon supporter, #nochanges__
 * However, I also fully recognize many avoid Patreon for various reasons and it's important to give alternative options to those who do not want to (or cannot) use Patreon.
 * I also recognize that often times what's best for supporter is to support all creators they like to support in a single place. If you already give majority of your support through a specific platform, doing so for DBM on same platform is of most benefit to you and that's what's most important.
+* Lastly, I'd prefer you use nothing at all if things are tight or you're just uncomfortable doing so. Above all else, just downloading and using DBM also shows your support. Continue to do so and tell your friends to do the same.
 
 # **What about Discord integration?**
 * Patreon, Youtube, Twitch, and Discord subs all support full discord integration by tier. So it doesn't matter which you use. For more information in specific tiers see above categories.
