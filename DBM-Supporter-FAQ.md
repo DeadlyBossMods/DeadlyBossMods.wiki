@@ -16,6 +16,18 @@ If you do give optional support though, don't forget to join the discord, as mos
 
 Of course, you're welcome to come hang out or get support on discord without being a supporter as well. As I said, nothing is ever paywalled. Support is just a way to show appreciation for the work and time that goes into DBM.
 
+<details>
+
+<summary>Tips for collapsed sections</summary>
+
+### Test Section
+
+You can add text within a collapsed section.
+
+You can add an image or a code block, too.
+
+</details>
+
 # **Here is a break down of supporter benefits**
 
 **Uncommon (Patreon):**
