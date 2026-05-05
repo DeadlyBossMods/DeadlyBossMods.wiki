@@ -4,7 +4,7 @@
 
 ## DBM Supporter Benefits Info
 
-[DBM Supporter Benefits Info](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/DBM-Supporter-Benefits-Info)
+[DBM Supporter FAQ](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/DBM-Supporter-FAQ)
 
 ## API Docs for Developers:
 
