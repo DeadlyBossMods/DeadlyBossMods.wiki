@@ -48,6 +48,10 @@ Of course, you're welcome to come hang out or get support on discord without bei
 </details>
 
 # **What are differences between supporting on Patreon, Twitch, Yout and Discord?**
+
+<details>
+<summary>Click to Expand</summary>
+
 **Patreon Pros:**
 * __Patreon only takes between 5-10% for their fees, giving most of your support to creators.__
 * Patreon gives access to more support options. You can give as little or as much as you want using more tier options or the custom option to plug in your own support amount. If you want to give 3.54 for some reason, you can.
@@ -81,6 +85,8 @@ Of course, you're welcome to come hang out or get support on discord without bei
 **Discord Cons:**
 * Doesn't grant any off discord features like Twitc, Youtube, and Patreon do. Twitch gives emotes usable all over twitch and patreon enables reading patreon blog posts (which I make a point NOT to post very often because I try to post most updates directly to Discord for all sub types)
 * It's a brand new feature that's bound to have quirks with it's rollout.
+
+</details>
 
 # **Which should I use?**
 * __As a creator, I'm biased to say Patreon has far lower "man in the middle" fees than other options. If you can use Patreon, this is ideal way to give support. If you're already a Patreon supporter, #nochanges__
