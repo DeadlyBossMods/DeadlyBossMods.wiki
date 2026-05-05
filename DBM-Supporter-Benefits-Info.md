@@ -2,7 +2,7 @@
 
 Many rallied to support me in 2018 when my health was in need and I'll always be grateful for those that helped me through that. There were a lot of you that didn't even use DBM anymore (or never did) that came to support short term during that. It's something I never asked for and will never forget.
 
-As for those of you that continue to support. Your continued support means you truly believe in the work that I do, for the long haul. It's because of all of you that I continue to work hard to keep making DBM, for years to come. Your support allows me to continue focusing on DBM with unparalleled dedication.
+As for those of you that continue to support. Your continued support shows you truly believe in the work that I do, for the long haul. It's because of all of you that I continue to work hard to keep making DBM, for years to come.
 
 This journey has had many ups and downs, but it's because of you that I've been able to keep going for so long. I could not do this without all of you and I appreciate all of you that continue to help with your support. Thank you.
 
