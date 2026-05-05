@@ -16,18 +16,9 @@ If you do give optional support though, don't forget to join the discord, as mos
 
 Of course, you're welcome to come hang out or get support on discord without being a supporter as well. As I said, nothing is ever paywalled. Support is just a way to show appreciation for the work and time that goes into DBM.
 
-<details>
-
-<summary>Tips for collapsed sections</summary>
-
-You can add text within a collapsed section.
-
-You can add an image or a code block, too.
-
-</details>
-
 # **Here is a break down of supporter benefits**
 <details>
+<summary>Click to Expand</summary>
 **Uncommon (Patreon):**
 * Access to Patron only feed on this site and a special "Uncommon" supporter color on DBM Discord server (Patreon Only)
 * Access to Supporter only discord channel on DBM Discord, which may have additional DBM status updates and conversations.
@@ -53,6 +44,7 @@ You can add an image or a code block, too.
 * Includes benefits of previous ranks, but with "Artifact" supporter color on DBM Discord server
 * In addition, you will also gain contributor rank in discord and have access to and be able to take part in behind the scenes development conversations and your opinion in this conversations will matter strongly.
 </details>
+
 # **What are differences between supporting on Patreon, Twitch, Yout and Discord?**
 **Patreon Pros:**
 * __Patreon only takes between 5-10% for their fees, giving most of your support to creators.__
