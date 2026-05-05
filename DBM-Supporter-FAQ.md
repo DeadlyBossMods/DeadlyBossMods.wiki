@@ -94,9 +94,10 @@ Of course, you're welcome to come hang out or get support on discord without bei
 * I also recognize that often times what's best for supporter is to support all creators they like to support in a single place. If you already give majority of your support through a specific platform, doing so for DBM on same platform is of most benefit to you and that's what's most important.
 
 # **What about Discord integration?**
-* Patreon, Youtube, and twitch all support full discord integration by tier. So it doesn't matter which you use. For more information in specific tiers see above categories.
+* Patreon, Youtube, Twitch, and Discord subs all support full discord integration by tier. So it doesn't matter which you use. For more information in specific tiers see above categories.
 * Integration will only work if you've actually linked you discord account to specific supporter account.
 * Github, Paypal, and X do not have discord integration support, but are still offered because they may be more convenient options
+* Discord server is public to all and can be joined at following link: https://discord.gg/deadlybossmods
 
 # **Support on Patreon:**
 https://www.patreon.com/deadlybossmods
