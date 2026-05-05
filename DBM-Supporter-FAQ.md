@@ -10,7 +10,7 @@ This journey has had many ups and downs, but it's because of you that I've been 
 
 Below I've listed many different ways you can help support. All of which, entirely optional of course. Every little bit continues to help me dedicate my time and energy into the ongoing development of DBM. Even just downloading and using DBM helps support it.
 
-Also, don't forget to join the discord, as most of the support options below include discord perks and access to better ongoing support and information and announcements. Enter into discussions with myself and other members of this great and large DBM community in both public and private supporters channels. :)
+Also, don't forget to join the discord, as most of the support options below include discord perks and access to better ongoing support and information and announcements. Enter into discussions with myself and other members of this great and large DBM community in both public and private supporters channels. :) Of course, you're welcome to come hang out or get support on discord without being a supporter as well. Nothing is ever paywalled. Support is just a way to show appreciation for the work and time that goes into DBM.
 
 # **Here is a break down of supporter benefits**
 
