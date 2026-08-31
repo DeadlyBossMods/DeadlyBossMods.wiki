@@ -37,7 +37,7 @@ You can also find a full list of all media files at https://github.com/DeadlyBos
 Example TOC File:
 
 ```
-## Interface: 120001, 50503, 30405, 38000, 20505, 11508
+## Interface: 120007, 120100, 50504, 40402, 30405, 38002, 20506, 11509
 ## Category: DBM
 ## Title:|cffffe00a<|r|cffff7d0aDBM Media|r|cffffe00a>|r |cff308530Voicepack VEM|r
 ## Title-ruRU:|cffffe00a<|r|cffff7d0aDBM Медиа|r|cffffe00a>|r |cff308530Голосовой пакет VEM|r
@@ -61,7 +61,7 @@ https://www.curseforge.com/wow/addons/dbm-voicepack-demo
 
 ## Additional Information:
 
-* The special warning sound filter will only work if Voice Pack version is accepted by current DBM version, to ensure no situations where users have both missing special warnings AND missing voices. The voice pack will still be full functional and is never disabled by DBM. 
+* The special warning sound filter will only work if Voice Pack version is accepted by current DBM version, to ensure no situations where users have both missing special warnings AND missing voices. The voice pack will still be full functional and is never disabled by DBM.
 * Only the special warning sound filter is disabled and user presented with an message that their voice pack may be out of date and to look for an update. Do not set this version higher to avoid filter disable or user message if your voice pack is missing files needed by encounter modules.
 * Countdown sounds can now be injected into countdown options if files 1.ogg through 10.ogg are placed within "count" folder inside your voice pack. DBM will auto add these sounds to countdown options if you have ## X-DBM-Voice-HasCount: 1.
 * If your voice pack is ONLY a countdown. Do not add X-DBM-Voice-Version field, or if you do, set version to 0
