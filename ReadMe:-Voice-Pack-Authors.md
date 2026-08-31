@@ -27,7 +27,8 @@ Voice Pack TOC File:
 * Version 16: Has new media for Ruby Sanctum and Sunken Temple (Season of Discovery) ("dpsstop.", "dpshard", "dpsmore", "dpsslow")
 * Version 17: Has new media for Mist of Pandaria: Remix and 11.x content (dungeons and first raid). ("movetostatue", "redyou", "blueyou", "purpleyou", "orangeyou", "yellowyou", "movetoweb", "movetoegg", "debuffyou", "paranoiayou", "rageyou", "findclearvent", "movetoflamethrower", "soakbeam", "runovermobs", "movetotendrils", "rollincoming", "enteringcombat", "leavingcombat")
 * Version 18: Has new media for Retail 11.1 content. ("chargethroughbomb", "screwup", "sparktowater")
-* Version 19: Has new media for retail 12.0 content. ("movetobeam", "movetoarrow", "frontalyou", "stunyou", "trapsincoming", "leapyou", "behindice", "fixateyou", "usegate")
+* Version 19: Has new media for retail 12.0 content. ("absorbyou", "arrowyou", "barrieryou", "beamincoming", "beamyou", "behindice", "bleedyou", "bouncer", "changeplatform", "cleaner", "colorchange", "colorchangesoon", "curseyou", "darknessyou", "dawncrystal", "devotionaura", "dotyou", "entertainer", "fearyou", "fixateyou", "frontalyou", "gloomincoming", "gloomyou", "graspyou", "kickorstopcast", "kite", "leapyou", "lightsoak", "lightyou", "lightrifts", "markyou", "movetoarrow", "movetobeam", "orbsincoming", "peaceaura", "raidsplit", "riftyou", "runesincoming", "runeyou", "runtotrap", "server", "silenceyou", "slamincoming", "soakincoming", "speedyou", "stunyou", "tankcombo", "trapsincoming", "usegate", "voidsoak", "voidyou", "wrathaura")
+* Version 20: Has new media for retail 12.1 content. ("eggyou", "frostyou", "holdingdeadlyorb", "holdingorb", "movetofire", "movetofrost", "movetopartner", "poisonyou", "slowyou")
 
 You can also find a full list of all media files at https://github.com/DeadlyBossMods/DeadlyBossMods/blob/master/DBM-Core/VoicePackSounds.lua
 
@@ -50,7 +51,7 @@ Example TOC File:
 ## X-DBM-Voice: 1
 ## X-DBM-Voice-Name: VEM English Female
 ## X-DBM-Voice-ShortName: VEM
-## X-DBM-Voice-Version: 19
+## X-DBM-Voice-Version: 20
 ## X-DBM-Voice-HasCount: 1
 ```
 
