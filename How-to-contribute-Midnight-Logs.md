@@ -7,7 +7,9 @@ viewer can display the relevant information in game for screenshot analysis.
 ## Capture a pull
 
 1. **Before the pull**, enable debug mode with `/dbm debug` if it is not already
-   enabled. Confirm the message says debug is ON; the command toggles it.
+   enabled. Confirm the message says debug is ON. Debug mode stays on across
+   game sessions until you toggle it off, so do not repeat the command before
+   each boss: doing so will turn it off and clear the retained logs.
 2. After the kill or wipe, open the viewer with `/dbm dlog`.
 3. Use the boss and pull menus to select the encounter you want to share. Pull
    labels include their duration, which can help identify the right attempt.
