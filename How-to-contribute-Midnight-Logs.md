@@ -1,6 +1,8 @@
-Midnight restricts access to some encounter information, so ordinary combat logs
-alone may not contain everything DBM developers need. DBM's debug viewer can
-display that information in game, where screenshots can be shared for analysis.
+Midnight addons cannot access the combat log in game. Warcraft Logs and
+`WoWCombatLog.txt` do not contain the in-game timeline and other event
+information DBM needs, making them largely useless for this work. Timeline
+events do not necessarily match combat-log events or their timing. DBM's debug
+viewer can display the relevant information in game for screenshot analysis.
 
 ## Capture a pull
 
@@ -9,7 +11,10 @@ display that information in game, where screenshots can be shared for analysis.
 2. After the kill or wipe, open the viewer with `/dbm dlog`.
 3. Use the boss and pull menus to select the encounter you want to share. Pull
    labels include their duration, which can help identify the right attempt.
-4. Set **Log filter** to **Level 3** so the capture includes all recorded levels.
+4. For the most useful contribution, set **Log filter** to **Level 3** so the
+   capture includes all recorded levels. Level 2 is the Midnight default and
+   is sufficient for most fights, but some need Level 3. Forever defaults to
+   Level 3 and requires it.
 5. Click **Capture**. Move your mouse away from the log immediately and keep
    other windows and UI elements from covering it. DBM will take the screenshots
    and advance through the pages automatically; do not scroll, click the viewer,
