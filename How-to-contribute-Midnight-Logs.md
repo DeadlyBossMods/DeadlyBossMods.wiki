@@ -26,6 +26,10 @@ viewer can display the relevant information in game for screenshot analysis.
    `ENCOUNTER_END`, with no obscured or missing lines. If capture is interrupted
    or a page is missing, capture the pull again.
 
+Example of the upper part of the debug log window (shown at Level 2):
+
+![Debug log showing a selected boss and pull, storage limit, and log filter](https://raw.githubusercontent.com/wiki/DeadlyBossMods/DeadlyBossMods/images/midnight-debug-log-example.png)
+
 The viewer retains a limited number of recent segments by default, including
 General segments between pulls. Capture important pulls before they are replaced.
 Turning debug mode off clears the retained logs, so wait until after capture to
