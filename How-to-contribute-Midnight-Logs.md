@@ -35,6 +35,11 @@ General segments between pulls. Capture important pulls before they are replaced
 Turning debug mode off clears the retained logs, so wait until after capture to
 toggle it off with `/dbm debug`.
 
+You can leave debug mode enabled between sessions. It typically has no
+noticeable performance impact, though retained logs use memory. Keeping it on
+is useful for reporting unexpected bugs: enabling it after a problem occurs
+cannot capture the events that led up to it.
+
 ### Optional: crop screenshots
 
 You may crop the images to remove everything outside the log, but keep the
