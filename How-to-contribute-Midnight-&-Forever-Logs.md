@@ -1,4 +1,4 @@
-Midnight addons cannot access the combat log in game. Warcraft Logs and
+Midnight and Forever addons cannot access the combat log in game. Warcraft Logs and
 `WoWCombatLog.txt` do not contain the in-game timeline and other event
 information DBM needs, making them largely useless for this work. Timeline
 events do not necessarily match combat-log events or their timing. DBM's debug
