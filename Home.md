@@ -14,7 +14,7 @@
 
 [[Info] DBM Callbacks](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/%5BInfo%5D-DBM-Events)
 
-[[Info] How to contribute Midnight Logs](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/How-to-contribute-Midnight-Logs)
+[[Info] How to contribute Midnight and Forever Logs](https://github.com/DeadlyBossMods/DeadlyBossMods/wiki/How-to-contribute-Midnight-&-Forever-Logs)
 
 ## Usage Docs for Users:
 
