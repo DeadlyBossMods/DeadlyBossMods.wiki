@@ -1,52 +1,52 @@
-Midnight and Forever addons cannot access the combat log in game. Warcraft Logs and
-`WoWCombatLog.txt` do not contain the in-game timeline and other event
-information DBM needs, making them largely useless for this work. Timeline
-events do not necessarily match combat-log events or their timing. DBM's debug
-viewer can display the relevant information in game for screenshot analysis.
+Midnight and Forever addons cannot access the combat log in game. Warcraft Logs
+and `WoWCombatLog.txt` do not contain the in-game timeline and other event
+information DBM needs. You can help by sharing a screenshot export from DBM's
+debug log.
 
-## Capture a pull
+## Open the log window
 
-1. **Before the pull**, enable debug mode with `/dbm debug` if it is not already
-   enabled. Confirm the message says debug is ON. Debug mode stays on across
-   game sessions until you toggle it off, so do not repeat the command before
-   each boss: doing so will turn it off and clear the retained logs.
-2. After the kill or wipe, open the viewer with `/dbm dlog`.
-3. Use the boss and pull menus to select the encounter you want to share. Pull
-   labels include their duration, which can help identify the right attempt.
-4. For the most useful contribution, set **Log filter** to **Level 3** so the
-   capture includes all recorded levels. Level 2 is the Midnight default and
-   is sufficient for most fights, but some need Level 3. Forever defaults to
-   Level 3 and requires it.
-5. Click **Capture**. Move your mouse away from the log immediately and keep
-   other windows and UI elements from covering it. DBM will take the screenshots
-   and advance through the pages automatically; do not scroll, click the viewer,
-   or take other screenshots until capture finishes.
-6. Find the images in your World of Warcraft **Screenshots** folder. Check that
-   you have every page for the selected pull, from `ENCOUNTER_START` through
-   `ENCOUNTER_END`, with no obscured or missing lines. If capture is interrupted
-   or a page is missing, capture the pull again.
+**Before the pull**, enable debug mode with `/dbm debug` if it is not already
+enabled. Confirm that the message says debug is **ON**. Debug mode stays on
+across game sessions; using the command again turns it off and clears retained
+logs.
 
-Example of the upper part of the debug log window (shown at Level 2):
+After the kill or wipe, type `/dbm dlog` to open the log window:
 
-![Debug log showing a selected boss and pull, storage limit, and log filter](https://raw.githubusercontent.com/wiki/DeadlyBossMods/DeadlyBossMods/images/midnight-debug-log-example.png)
+![DBM debug log window](https://raw.githubusercontent.com/wiki/DeadlyBossMods/DeadlyBossMods/images/Log_Window_Full.PNG)
 
-The viewer retains a limited number of recent segments by default, including
-General segments between pulls. Capture important pulls before they are replaced.
-Turning debug mode off clears the retained logs, so wait until after capture to
-toggle it off with `/dbm debug`.
+The default log filter and other settings are fine. You don't need to change
+them unless a developer asks you to.
 
-You can leave debug mode enabled between sessions. It typically has no
-noticeable performance impact, though retained logs use memory. Keeping it on
-is useful for reporting unexpected bugs: enabling it after a problem occurs
-cannot capture the events that led up to it.
+## Select the boss and pull
 
-### Optional: crop screenshots
+Use the first menu to select the boss:
 
-You may crop the images to remove everything outside the log, but keep the
-entire log window, including all lines and both ends of each line. Use a tool
-that preserves the original resolution and image quality: do not resize,
-resample, change the image format, or apply lossy compression. Keep the
-originals in case a crop cuts off information.
+![Selecting a boss](https://raw.githubusercontent.com/wiki/DeadlyBossMods/DeadlyBossMods/images/Log_Window_Select_boss.PNG)
+
+Use the second menu to select the pull you want to share. The pull number,
+difficulty and duration can help you identify the right attempt:
+
+![Selecting a pull](https://raw.githubusercontent.com/wiki/DeadlyBossMods/DeadlyBossMods/images/Log_Window_Select_pull.PNG)
+
+DBM retains a limited number of recent segments, including General segments
+between pulls, so export important pulls before they are replaced.
+
+## Export the screenshots
+
+At the bottom of the window, select **Binary (machine-readable)** and click
+**Export to screenshot**:
+
+![Binary capture selected beside the export button](https://raw.githubusercontent.com/wiki/DeadlyBossMods/DeadlyBossMods/images/Log_Window_Binary_Capture.PNG)
+
+DBM will report how many screenshots were saved. Find them in your World of
+Warcraft **Screenshots** folder. A capture looks like this:
+
+![Example of an exported capture](https://raw.githubusercontent.com/wiki/DeadlyBossMods/DeadlyBossMods/images/Example_Screenshot.png)
+
+A pull may produce more than one screenshot. Make sure you have **all** the
+files for that export; if any are missing or the export failed, export the pull
+again. Keep the original PNG files unchanged: do not crop, resize, or convert
+them.
 
 ## Share the screenshots
 
@@ -55,5 +55,5 @@ the DBM Discord or attach it to a [GitHub issue](https://github.com/DeadlyBossMo
 Include the boss, difficulty, and whether it was a kill or wipe. If public
 attachments are unavailable on Discord, ask how to share the ZIP.
 
-Screenshots can contain player names or other UI information. Review them
-before sharing.
+Captures can contain player names or other information even when it is not
+readable in the image. Share them only where you are comfortable doing so.
