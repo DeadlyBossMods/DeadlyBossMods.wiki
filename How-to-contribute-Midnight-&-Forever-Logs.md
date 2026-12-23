@@ -55,5 +55,4 @@ the DBM Discord or attach it to a [GitHub issue](https://github.com/DeadlyBossMo
 Include the boss, difficulty, and whether it was a kill or wipe. If public
 attachments are unavailable on Discord, ask how to share the ZIP.
 
-Captures can contain player names or other information even when it is not
-readable in the image. Share them only where you are comfortable doing so.
+Captures will not contain any personal information of any kind outside of player names for raid members. No part of screen is captured beyond the encounter logs.
